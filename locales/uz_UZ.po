@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Uzbek Translation (uz_UZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: uz_UZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Ovoz yozgich"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Yozish sifatini almashtirish"
+
+msgid "Gate On"
+msgstr "Darvoza yoqilgan"
+
+msgid "Gate Off"
+msgstr "Darvoza oʻchirilgan"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Nutq shovqin darvozasini yoqish/oʻchirish"
+
+msgid "Gain {value}"
+msgstr "Kuchaytirish {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Yozuvlar jildini ochish (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "YOZUVLAR"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Hali yozuvlar yoʻq.\nBoshlash uchun qizil tugmani bosing."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "TAYYOR"
+
+msgid "● RECORDING"
+msgstr "● YOZILMOQDA"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ PAUZA"
+
+msgid "▶ PLAYING"
+msgstr "▶ IJRO ETILMOQDA"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Yangi studiya yozuvi"
+
+msgid "Ready to Record"
+msgstr "Yozishga tayyor"
+
+msgid "Click to Rename"
+msgstr "Nomini oʻzgartirish uchun bosing"
+
+msgid "Save"
+msgstr "Saqlash"
+
+msgid "Delete Recording"
+msgstr "Yozuvni oʻchirish"
+
+msgid "Confirm Delete"
+msgstr "Oʻchirishni tasdiqlash"
+
+msgid "Cancel"
+msgstr "Bekor qilish"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Yozishni boshlash (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Yozishni toʻxtatish va saqlash (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Davom ettirish"
+
+msgid "Pause"
+msgstr "Pauza"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Yozishni pauza qilish / davom ettirish (Space)"
+
+msgid "Marker"
+msgstr "Belgi"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Bob belgisini qoʻyish (M)"
+
+msgid "−5s"
+msgstr "−5s"
+
+msgid "Rewind 5 Seconds"
+msgstr "5 soniya orqaga qaytarish"
+
+msgid "Play"
+msgstr "Ijro etish"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Tanlangan yozuvni ijro etish / pauza qilish (Space)"
+
+msgid "+5s"
+msgstr "+5s"
+
+msgid "Forward 5 Seconds"
+msgstr "5 soniya oldinga oʻtkazish"
+
+msgid "Cycle Playback Speed"
+msgstr "Ijro tezligini almashtirish"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "{time} vaqtida bob belgisi qoʻshildi"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "{time} vaqtida bob belgisi qoʻyildi"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Yozuv ~/Recordings jildiga saqlandi"
+
+msgid "No recording selected to play."
+msgstr "Ijro etish uchun yozuv tanlanmagan."
+
+msgid "Recording renamed."
+msgstr "Yozuv nomi oʻzgartirildi."
+
+msgid "Invalid name or file already exists."
+msgstr "Notoʻgʻri nom yoki fayl allaqachon mavjud."
+
+msgid "Recording deleted."
+msgstr "Yozuv oʻchirildi."
+
+msgid "Could not delete recording."
+msgstr "Yozuvni oʻchirib boʻlmadi."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Mikrofon mavjud emas: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio xatosi"
+
+msgid "Stop recording before playing back."
+msgstr "Ijro etishdan oldin yozishni toʻxtating."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Qoʻllab-quvvatlanmaydigan yoki buzilgan WAV yozuvi."
+
+# Global Menu — File
+msgid "_File"
+msgstr "Fayl"
+
+msgid "Start / Stop _Recording"
+msgstr "Yozishni boshlash / toʻxtatish"
+
+msgid "Open _Recordings Folder"
+msgstr "Yozuvlar jildini ochish"
+
+msgid "_Quit"
+msgstr "Chiqish"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "Audio"
+
+msgid "Show _Library Sidebar"
+msgstr "Kutubxona yon panelini koʻrsatish"
+
+msgid "Speech _Noise Gate"
+msgstr "Nutq shovqin darvozasi"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Sifat: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Sifat: 44.1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Sifat: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Mavzu: Tizim"
+
+msgid "Theme: Light"
+msgstr "Mavzu: Yorugʻ"
+
+msgid "Theme: Dark"
+msgstr "Mavzu: Qorongʻi"
+
+msgid "Theme: Live"
+msgstr "Mavzu: Jonli"

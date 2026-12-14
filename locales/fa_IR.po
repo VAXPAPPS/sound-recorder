@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Persian Translation (fa_IR)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "ضبط‌کننده صدا"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "تغییر چرخه‌ای کیفیت ضبط"
+
+msgid "Gate On"
+msgstr "گیت روشن"
+
+msgid "Gate Off"
+msgstr "گیت خاموش"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "تغییر وضعیت گیت نویز گفتار"
+
+msgid "Gain {value}"
+msgstr "بهره {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "باز کردن پوشه ضبط‌ها (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "۴۸ کیلوهرتز استریو"
+
+msgid "44.1 kHz Mono"
+msgstr "۴۴٫۱ کیلوهرتز مونو"
+
+msgid "96 kHz Hi-Res"
+msgstr "۹۶ کیلوهرتز باکیفیت بالا"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "ضبط‌ها"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "هنوز ضبطی وجود ندارد.\nبرای شروع دکمه قرمز را فشار دهید."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "آماده"
+
+msgid "● RECORDING"
+msgstr "● در حال ضبط"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ مکث شده"
+
+msgid "▶ PLAYING"
+msgstr "▶ در حال پخش"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} کیلوهرتز • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "استریو"
+
+msgid "Mono"
+msgstr "مونو"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "ضبط استودیویی جدید"
+
+msgid "Ready to Record"
+msgstr "آماده برای ضبط"
+
+msgid "Click to Rename"
+msgstr "برای تغییر نام کلیک کنید"
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "Delete Recording"
+msgstr "حذف ضبط"
+
+msgid "Confirm Delete"
+msgstr "تأیید حذف"
+
+msgid "Cancel"
+msgstr "لغو"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "شروع ضبط (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "توقف و ذخیره ضبط (Ctrl+R)"
+
+msgid "Resume"
+msgstr "ادامه"
+
+msgid "Pause"
+msgstr "مکث"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "مکث / ادامه ضبط (Space)"
+
+msgid "Marker"
+msgstr "نشانگر"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "افزودن نشانگر فصل (M)"
+
+msgid "−5s"
+msgstr "−۵ ثانیه"
+
+msgid "Rewind 5 Seconds"
+msgstr "عقب‌گرد ۵ ثانیه"
+
+msgid "Play"
+msgstr "پخش"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "پخش / مکث ضبط انتخاب‌شده (Space)"
+
+msgid "+5s"
+msgstr "+۵ ثانیه"
+
+msgid "Forward 5 Seconds"
+msgstr "جلو بردن ۵ ثانیه"
+
+msgid "Cycle Playback Speed"
+msgstr "تغییر چرخه‌ای سرعت پخش"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "نشانگر فصل در {time} اضافه شد"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "نشانگر فصل در {time} ثبت شد"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "ضبط در ~/Recordings ذخیره شد"
+
+msgid "No recording selected to play."
+msgstr "هیچ ضبطی برای پخش انتخاب نشده است."
+
+msgid "Recording renamed."
+msgstr "نام ضبط تغییر یافت."
+
+msgid "Invalid name or file already exists."
+msgstr "نام نامعتبر است یا فایل از قبل وجود دارد."
+
+msgid "Recording deleted."
+msgstr "ضبط حذف شد."
+
+msgid "Could not delete recording."
+msgstr "حذف ضبط ممکن نشد."
+
+msgid "Microphone unavailable: {error}"
+msgstr "میکروفون در دسترس نیست: {error}"
+
+msgid "PulseAudio error"
+msgstr "خطای PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "پیش از پخش، ضبط را متوقف کنید."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "فایل WAV ضبط‌شده پشتیبانی نمی‌شود یا خراب است."
+
+# Global Menu — File
+msgid "_File"
+msgstr "فایل"
+
+msgid "Start / Stop _Recording"
+msgstr "شروع / توقف ضبط"
+
+msgid "Open _Recordings Folder"
+msgstr "باز کردن پوشه ضبط‌ها"
+
+msgid "_Quit"
+msgstr "خروج"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "صدا"
+
+msgid "Show _Library Sidebar"
+msgstr "نمایش نوار کناری کتابخانه"
+
+msgid "Speech _Noise Gate"
+msgstr "گیت نویز گفتار"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "کیفیت: ۴۸ کیلوهرتز استریو"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "کیفیت: ۴۴٫۱ کیلوهرتز مونو"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "کیفیت: ۹۶ کیلوهرتز باکیفیت بالا"
+
+msgid "Theme: System"
+msgstr "پوسته: سیستم"
+
+msgid "Theme: Light"
+msgstr "پوسته: روشن"
+
+msgid "Theme: Dark"
+msgstr "پوسته: تیره"
+
+msgid "Theme: Live"
+msgstr "پوسته: زنده"

@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Russian Translation (ru_RU)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Диктофон"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Переключить качество записи"
+
+msgid "Gate On"
+msgstr "Гейт вкл."
+
+msgid "Gate Off"
+msgstr "Гейт выкл."
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Переключить речевой шумоподавитель"
+
+msgid "Gain {value}"
+msgstr "Усиление {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Открыть папку с записями (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 кГц Стерео"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 кГц Моно"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 кГц Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "ЗАПИСИ"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Записей пока нет.\nНажмите красную кнопку, чтобы начать."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "ГОТОВ"
+
+msgid "● RECORDING"
+msgstr "● ЗАПИСЬ"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ ПАУЗА"
+
+msgid "▶ PLAYING"
+msgstr "▶ ВОСПРОИЗВЕДЕНИЕ"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} кГц • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Стерео"
+
+msgid "Mono"
+msgstr "Моно"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Новая студийная запись"
+
+msgid "Ready to Record"
+msgstr "Готов к записи"
+
+msgid "Click to Rename"
+msgstr "Нажмите, чтобы переименовать"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Delete Recording"
+msgstr "Удалить запись"
+
+msgid "Confirm Delete"
+msgstr "Подтвердить удаление"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Начать запись (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Остановить и сохранить запись (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Продолжить"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Пауза / Продолжить запись (Space)"
+
+msgid "Marker"
+msgstr "Маркер"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Добавить маркер главы (M)"
+
+msgid "−5s"
+msgstr "−5 с"
+
+msgid "Rewind 5 Seconds"
+msgstr "Перемотать назад на 5 секунд"
+
+msgid "Play"
+msgstr "Воспроизвести"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Воспроизвести / Пауза выбранной записи (Space)"
+
+msgid "+5s"
+msgstr "+5 с"
+
+msgid "Forward 5 Seconds"
+msgstr "Перемотать вперёд на 5 секунд"
+
+msgid "Cycle Playback Speed"
+msgstr "Переключить скорость воспроизведения"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Маркер главы добавлен на {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Маркер главы установлен на {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Запись сохранена в ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Не выбрана запись для воспроизведения."
+
+msgid "Recording renamed."
+msgstr "Запись переименована."
+
+msgid "Invalid name or file already exists."
+msgstr "Недопустимое имя или файл уже существует."
+
+msgid "Recording deleted."
+msgstr "Запись удалена."
+
+msgid "Could not delete recording."
+msgstr "Не удалось удалить запись."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Микрофон недоступен: {error}"
+
+msgid "PulseAudio error"
+msgstr "Ошибка PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "Остановите запись перед воспроизведением."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Неподдерживаемая или повреждённая запись WAV."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Файл"
+
+msgid "Start / Stop _Recording"
+msgstr "Начать / Остановить _запись"
+
+msgid "Open _Recordings Folder"
+msgstr "Открыть папку с _записями"
+
+msgid "_Quit"
+msgstr "_Выход"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Аудио"
+
+msgid "Show _Library Sidebar"
+msgstr "Показать боковую панель _библиотеки"
+
+msgid "Speech _Noise Gate"
+msgstr "Речевой _шумоподавитель"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Качество: 48 кГц Стерео"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Качество: 44.1 кГц Моно"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Качество: 96 кГц Hi-Res"
+
+msgid "Theme: System"
+msgstr "Тема: Системная"
+
+msgid "Theme: Light"
+msgstr "Тема: Светлая"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тёмная"
+
+msgid "Theme: Live"
+msgstr "Тема: Живая"

@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Dutch Translation (nl_NL)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Geluidsrecorder"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Opnamekwaliteit wisselen"
+
+msgid "Gate On"
+msgstr "Gate aan"
+
+msgid "Gate Off"
+msgstr "Gate uit"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Spraak-noise-gate in-/uitschakelen"
+
+msgid "Gain {value}"
+msgstr "Versterking {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Opnamemap openen (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44,1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "OPNAMEN"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Nog geen opnamen.\nDruk op de rode knop om te starten."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "GEREED"
+
+msgid "● RECORDING"
+msgstr "● OPNEMEN"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ GEPAUZEERD"
+
+msgid "▶ PLAYING"
+msgstr "▶ AFSPELEN"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Nieuwe studio-opname"
+
+msgid "Ready to Record"
+msgstr "Klaar om op te nemen"
+
+msgid "Click to Rename"
+msgstr "Klik om te hernoemen"
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Delete Recording"
+msgstr "Opname verwijderen"
+
+msgid "Confirm Delete"
+msgstr "Verwijderen bevestigen"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Opname starten (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Opname stoppen & opslaan (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Hervatten"
+
+msgid "Pause"
+msgstr "Pauzeren"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Opname pauzeren / hervatten (Spatie)"
+
+msgid "Marker"
+msgstr "Markering"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Hoofdstukmarkering plaatsen (M)"
+
+msgid "−5s"
+msgstr "−5 s"
+
+msgid "Rewind 5 Seconds"
+msgstr "5 seconden terugspoelen"
+
+msgid "Play"
+msgstr "Afspelen"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Geselecteerde opname afspelen / pauzeren (Spatie)"
+
+msgid "+5s"
+msgstr "+5 s"
+
+msgid "Forward 5 Seconds"
+msgstr "5 seconden vooruitspoelen"
+
+msgid "Cycle Playback Speed"
+msgstr "Afspeelsnelheid wisselen"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Hoofdstukmarkering toegevoegd op {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Hoofdstukmarkering geplaatst op {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Opname opgeslagen in ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Geen opname geselecteerd om af te spelen."
+
+msgid "Recording renamed."
+msgstr "Opname hernoemd."
+
+msgid "Invalid name or file already exists."
+msgstr "Ongeldige naam of bestand bestaat al."
+
+msgid "Recording deleted."
+msgstr "Opname verwijderd."
+
+msgid "Could not delete recording."
+msgstr "Kan opname niet verwijderen."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Microfoon niet beschikbaar: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio-fout"
+
+msgid "Stop recording before playing back."
+msgstr "Stop de opname voordat u afspeelt."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Niet-ondersteunde of beschadigde WAV-opname."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Bestand"
+
+msgid "Start / Stop _Recording"
+msgstr "Opname sta_rten / stoppen"
+
+msgid "Open _Recordings Folder"
+msgstr "Opnamema_p openen"
+
+msgid "_Quit"
+msgstr "_Afsluiten"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Audio"
+
+msgid "Show _Library Sidebar"
+msgstr "_Bibliotheekzijbalk tonen"
+
+msgid "Speech _Noise Gate"
+msgstr "Spraak-_noise-gate"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Kwaliteit: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Kwaliteit: 44,1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Kwaliteit: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Thema: Systeem"
+
+msgid "Theme: Light"
+msgstr "Thema: Licht"
+
+msgid "Theme: Dark"
+msgstr "Thema: Donker"
+
+msgid "Theme: Live"
+msgstr "Thema: Live"

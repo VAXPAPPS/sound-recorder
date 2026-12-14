@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Finnish Translation (fi_FI)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: fi_FI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Ääninauhuri"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Vaihda tallennuslaatua"
+
+msgid "Gate On"
+msgstr "Portti päällä"
+
+msgid "Gate Off"
+msgstr "Portti pois"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Vaihda puheen kohinaportti"
+
+msgid "Gain {value}"
+msgstr "Vahvistus {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Avaa tallenteiden kansio (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44,1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "TALLENTEET"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Ei vielä tallenteita.\nAloita painamalla punaista painiketta."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "VALMIS"
+
+msgid "● RECORDING"
+msgstr "● TALLENTAA"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ TAUOLLA"
+
+msgid "▶ PLAYING"
+msgstr "▶ TOISTAA"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Uusi studiotallenne"
+
+msgid "Ready to Record"
+msgstr "Valmis tallentamaan"
+
+msgid "Click to Rename"
+msgstr "Nimeä uudelleen napsauttamalla"
+
+msgid "Save"
+msgstr "Tallenna"
+
+msgid "Delete Recording"
+msgstr "Poista tallenne"
+
+msgid "Confirm Delete"
+msgstr "Vahvista poisto"
+
+msgid "Cancel"
+msgstr "Peruuta"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Aloita tallennus (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Lopeta ja tallenna (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Jatka"
+
+msgid "Pause"
+msgstr "Tauko"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Keskeytä / jatka tallennusta (Space)"
+
+msgid "Marker"
+msgstr "Merkki"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Lisää lukumerkki (M)"
+
+msgid "−5s"
+msgstr "−5s"
+
+msgid "Rewind 5 Seconds"
+msgstr "Kelaa 5 sekuntia taaksepäin"
+
+msgid "Play"
+msgstr "Toista"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Toista / keskeytä valittu tallenne (Space)"
+
+msgid "+5s"
+msgstr "+5s"
+
+msgid "Forward 5 Seconds"
+msgstr "Kelaa 5 sekuntia eteenpäin"
+
+msgid "Cycle Playback Speed"
+msgstr "Vaihda toistonopeutta"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Lukumerkki lisätty kohtaan {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Lukumerkki asetettu kohtaan {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Tallenne tallennettu kansioon ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Toistettavaa tallennetta ei ole valittu."
+
+msgid "Recording renamed."
+msgstr "Tallenne nimetty uudelleen."
+
+msgid "Invalid name or file already exists."
+msgstr "Virheellinen nimi tai tiedosto on jo olemassa."
+
+msgid "Recording deleted."
+msgstr "Tallenne poistettu."
+
+msgid "Could not delete recording."
+msgstr "Tallennetta ei voitu poistaa."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Mikrofoni ei ole käytettävissä: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio-virhe"
+
+msgid "Stop recording before playing back."
+msgstr "Lopeta tallennus ennen toistoa."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Tukematon tai vioittunut WAV-tallenne."
+
+# Global Menu — File
+msgid "_File"
+msgstr "Tiedosto"
+
+msgid "Start / Stop _Recording"
+msgstr "Aloita / lopeta tallennus"
+
+msgid "Open _Recordings Folder"
+msgstr "Avaa tallenteiden kansio"
+
+msgid "_Quit"
+msgstr "Lopeta"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "Ääni"
+
+msgid "Show _Library Sidebar"
+msgstr "Näytä kirjaston sivupalkki"
+
+msgid "Speech _Noise Gate"
+msgstr "Puheen kohinaportti"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Laatu: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Laatu: 44,1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Laatu: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Teema: Järjestelmä"
+
+msgid "Theme: Light"
+msgstr "Teema: Vaalea"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tumma"
+
+msgid "Theme: Live"
+msgstr "Teema: Live"

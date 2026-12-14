@@ -1,0 +1,218 @@
+# VAXP Sound Recorder — Estonian Translation (et_EE)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: et_EE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Helisalvesti"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Vaheta salvestuskvaliteeti"
+
+msgid "Gate On"
+msgstr "Müravärav sees"
+
+msgid "Gate Off"
+msgstr "Müravärav väljas"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Lülita kõne müravärav sisse/välja"
+
+msgid "Gain {value}"
+msgstr "Võimendus {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Ava salvestiste kaust (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "SALVESTISED"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Salvestisi veel pole.\nAlustamiseks vajuta punast nuppu."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "VALMIS"
+
+msgid "● RECORDING"
+msgstr "● SALVESTAB"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ PAUSIL"
+
+msgid "▶ PLAYING"
+msgstr "▶ ESITAB"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Uus stuudiosalvestis"
+
+msgid "Ready to Record"
+msgstr "Salvestamiseks valmis"
+
+msgid "Click to Rename"
+msgstr "Klõpsa ümbernimetamiseks"
+
+msgid "Save"
+msgstr "Salvesta"
+
+msgid "Delete Recording"
+msgstr "Kustuta salvestis"
+
+msgid "Confirm Delete"
+msgstr "Kinnita kustutamine"
+
+msgid "Cancel"
+msgstr "Loobu"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Alusta salvestamist (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Peata ja salvesta (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Jätka"
+
+msgid "Pause"
+msgstr "Paus"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Peata / jätka salvestamist (Space)"
+
+msgid "Marker"
+msgstr "Marker"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Lisa peatükimarker (M)"
+
+msgid "−5s"
+msgstr "−5s"
+
+msgid "Rewind 5 Seconds"
+msgstr "Keri 5 sekundit tagasi"
+
+msgid "Play"
+msgstr "Esita"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Esita / peata valitud salvestis (Space)"
+
+msgid "+5s"
+msgstr "+5s"
+
+msgid "Forward 5 Seconds"
+msgstr "Keri 5 sekundit edasi"
+
+msgid "Cycle Playback Speed"
+msgstr "Vaheta taasesituskiirust"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Peatükimarker lisatud ajal {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Peatükimarker asetatud ajal {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Salvestis salvestati kausta ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Esitamiseks pole salvestist valitud."
+
+msgid "Recording renamed."
+msgstr "Salvestis ümber nimetatud."
+
+msgid "Invalid name or file already exists."
+msgstr "Vigane nimi või fail on juba olemas."
+
+msgid "Recording deleted."
+msgstr "Salvestis kustutatud."
+
+msgid "Could not delete recording."
+msgstr "Salvestist ei õnnestunud kustutada."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Mikrofon pole saadaval: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio viga"
+
+msgid "Stop recording before playing back."
+msgstr "Peata salvestamine enne taasesitust."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Toetamata või rikutud WAV-salvestis."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Fail"
+
+msgid "Start / Stop _Recording"
+msgstr "Alusta / peata _salvestamine"
+
+msgid "Open _Recordings Folder"
+msgstr "Ava _salvestiste kaust"
+
+msgid "_Quit"
+msgstr "_Välju"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Heli"
+
+msgid "Show _Library Sidebar"
+msgstr "Kuva _teegi külgriba"
+
+msgid "Speech _Noise Gate"
+msgstr "Kõne _müravärav"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Kvaliteet: 48 kHz stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Kvaliteet: 44.1 kHz mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Kvaliteet: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Teema: Süsteem"
+
+msgid "Theme: Light"
+msgstr "Teema: Hele"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tume"
+
+msgid "Theme: Live"
+msgstr "Teema: Reaalajas"
+

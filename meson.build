@@ -70,3 +70,7 @@ install_data('logo/vrecorder.svg',
   rename: 'sound-recorder.svg',
 )
 
+install_subdir('locales',
+  install_dir: get_option('datadir') / 'sound-recorder',
+)
+

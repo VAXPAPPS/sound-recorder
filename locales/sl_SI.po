@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Slovenian Translation (sl_SI)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: sl_SI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Snemalnik zvoka"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Preklopi kakovost snemanja"
+
+msgid "Gate On"
+msgstr "Vrata vklopljena"
+
+msgid "Gate Off"
+msgstr "Vrata izklopljena"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Preklopi šumna vrata za govor"
+
+msgid "Gain {value}"
+msgstr "Ojačanje {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Odpri mapo s posnetki (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "POSNETKI"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Še ni posnetkov.\nZa začetek pritisnite rdeči gumb."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "PRIPRAVLJENO"
+
+msgid "● RECORDING"
+msgstr "● SNEMANJE"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ PREMOR"
+
+msgid "▶ PLAYING"
+msgstr "▶ PREDVAJANJE"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Nov studijski posnetek"
+
+msgid "Ready to Record"
+msgstr "Pripravljeno za snemanje"
+
+msgid "Click to Rename"
+msgstr "Kliknite za preimenovanje"
+
+msgid "Save"
+msgstr "Shrani"
+
+msgid "Delete Recording"
+msgstr "Izbriši posnetek"
+
+msgid "Confirm Delete"
+msgstr "Potrdi brisanje"
+
+msgid "Cancel"
+msgstr "Prekliči"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Začni snemanje (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Ustavi in shrani posnetek (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Nadaljuj"
+
+msgid "Pause"
+msgstr "Premor"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Premor / Nadaljuj zajem (Space)"
+
+msgid "Marker"
+msgstr "Oznaka"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Dodaj oznako poglavja (M)"
+
+msgid "−5s"
+msgstr "−5 s"
+
+msgid "Rewind 5 Seconds"
+msgstr "Previj nazaj za 5 sekund"
+
+msgid "Play"
+msgstr "Predvajaj"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Predvajaj / Premor izbranega posnetka (Space)"
+
+msgid "+5s"
+msgstr "+5 s"
+
+msgid "Forward 5 Seconds"
+msgstr "Previj naprej za 5 sekund"
+
+msgid "Cycle Playback Speed"
+msgstr "Preklopi hitrost predvajanja"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Oznaka poglavja dodana ob {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Oznaka poglavja postavljena ob {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Posnetek shranjen v ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Noben posnetek ni izbran za predvajanje."
+
+msgid "Recording renamed."
+msgstr "Posnetek preimenovan."
+
+msgid "Invalid name or file already exists."
+msgstr "Neveljavno ime ali datoteka že obstaja."
+
+msgid "Recording deleted."
+msgstr "Posnetek izbrisan."
+
+msgid "Could not delete recording."
+msgstr "Posnetka ni bilo mogoče izbrisati."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Mikrofon ni na voljo: {error}"
+
+msgid "PulseAudio error"
+msgstr "Napaka PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "Pred predvajanjem ustavite snemanje."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Nepodprt ali poškodovan posnetek WAV."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Datoteka"
+
+msgid "Start / Stop _Recording"
+msgstr "Začni / Ustavi _snemanje"
+
+msgid "Open _Recordings Folder"
+msgstr "Odpri mapo s _posnetki"
+
+msgid "_Quit"
+msgstr "_Izhod"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Zvok"
+
+msgid "Show _Library Sidebar"
+msgstr "Prikaži stransko vrstico _knjižnice"
+
+msgid "Speech _Noise Gate"
+msgstr "Šumna _vrata za govor"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Kakovost: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Kakovost: 44.1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Kakovost: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Tema: Sistemska"
+
+msgid "Theme: Light"
+msgstr "Tema: Svetla"
+
+msgid "Theme: Dark"
+msgstr "Tema: Temna"
+
+msgid "Theme: Live"
+msgstr "Tema: V živo"

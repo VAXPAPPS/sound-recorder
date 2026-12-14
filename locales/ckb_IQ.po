@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Central Kurdish Translation (ckb_IQ)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: ckb_IQ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "تۆمارکەری دەنگ"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "گۆڕینی کوالێتی تۆمارکردن"
+
+msgid "Gate On"
+msgstr "دەروازە چالاکە"
+
+msgid "Gate Off"
+msgstr "دەروازە ناچالاکە"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "گۆڕینی دەروازەی ژاوەژاوی قسەکردن"
+
+msgid "Gain {value}"
+msgstr "بەهێزکردن (Gain) {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "کردنەوەی فۆڵدەری تۆمارەکان (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "٤٨ کیلۆهێرتز ستێریۆ"
+
+msgid "44.1 kHz Mono"
+msgstr "٤٤.١ کیلۆهێرتز مۆنۆ"
+
+msgid "96 kHz Hi-Res"
+msgstr "٩٦ کیلۆهێرتز کوالێتی بەرز"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "تۆمارەکان"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "هێشتا هیچ تۆمارێک نییە.\nبۆ دەستپێکردن دوگمە سوورەکە دابگرە."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "ئامادەیە"
+
+msgid "● RECORDING"
+msgstr "● تۆمارکردن"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ وەستاوە"
+
+msgid "▶ PLAYING"
+msgstr "▶ لێدەدرێت"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} کیلۆهێرتز • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "ستێریۆ"
+
+msgid "Mono"
+msgstr "مۆنۆ"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "تۆماری ستۆدیۆی نوێ"
+
+msgid "Ready to Record"
+msgstr "ئامادەیە بۆ تۆمارکردن"
+
+msgid "Click to Rename"
+msgstr "کرتە بکە بۆ ناونانەوە"
+
+msgid "Save"
+msgstr "پاشەکەوتکردن"
+
+msgid "Delete Recording"
+msgstr "سڕینەوەی تۆمار"
+
+msgid "Confirm Delete"
+msgstr "دڵنیاکردنەوەی سڕینەوە"
+
+msgid "Cancel"
+msgstr "هەڵوەشاندنەوە"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "دەستپێکردنی تۆمارکردن (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "وەستاندن و پاشەکەوتکردنی تۆمار (Ctrl+R)"
+
+msgid "Resume"
+msgstr "بەردەوامبوون"
+
+msgid "Pause"
+msgstr "وەستان"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "وەستان / بەردەوامبوونی تۆمارکردن (Space)"
+
+msgid "Marker"
+msgstr "نیشانە"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "دانانی نیشانەی بەش (M)"
+
+msgid "−5s"
+msgstr "−٥چ"
+
+msgid "Rewind 5 Seconds"
+msgstr "گەڕانەوە ٥ چرکە"
+
+msgid "Play"
+msgstr "لێدان"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "لێدان / وەستاندنی تۆماری هەڵبژێردراو (Space)"
+
+msgid "+5s"
+msgstr "+٥چ"
+
+msgid "Forward 5 Seconds"
+msgstr "پێشخستن ٥ چرکە"
+
+msgid "Cycle Playback Speed"
+msgstr "گۆڕینی خێرایی لێدان"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "نیشانەی بەش لە {time} زیادکرا"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "نیشانەی بەش لە {time} دانرا"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "تۆمار لە ~/Recordings پاشەکەوتکرا"
+
+msgid "No recording selected to play."
+msgstr "هیچ تۆمارێک بۆ لێدان هەڵنەبژێردراوە."
+
+msgid "Recording renamed."
+msgstr "ناوی تۆمار گۆڕدرا."
+
+msgid "Invalid name or file already exists."
+msgstr "ناو نادروستە یان فایلەکە پێشتر هەیە."
+
+msgid "Recording deleted."
+msgstr "تۆمار سڕایەوە."
+
+msgid "Could not delete recording."
+msgstr "نەتوانرا تۆمارەکە بسڕدرێتەوە."
+
+msgid "Microphone unavailable: {error}"
+msgstr "مایکرۆفۆن بەردەست نییە: {error}"
+
+msgid "PulseAudio error"
+msgstr "هەڵەی PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "پێش لێدانەوە تۆمارکردن بوەستێنە."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "تۆماری WAV پشتگیری نەکراوە یان تێکچووە."
+
+# Global Menu — File
+msgid "_File"
+msgstr "فایل"
+
+msgid "Start / Stop _Recording"
+msgstr "دەستپێکردن / وەستاندنی تۆمارکردن"
+
+msgid "Open _Recordings Folder"
+msgstr "کردنەوەی فۆڵدەری تۆمارەکان"
+
+msgid "_Quit"
+msgstr "دەرچوون"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "دەنگ"
+
+msgid "Show _Library Sidebar"
+msgstr "پیشاندانی لاتەنیشتی کتێبخانە"
+
+msgid "Speech _Noise Gate"
+msgstr "دەروازەی ژاوەژاوی قسەکردن"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "کوالێتی: ٤٨ کیلۆهێرتز ستێریۆ"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "کوالێتی: ٤٤.١ کیلۆهێرتز مۆنۆ"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "کوالێتی: ٩٦ کیلۆهێرتز کوالێتی بەرز"
+
+msgid "Theme: System"
+msgstr "ڕووکار: سیستەم"
+
+msgid "Theme: Light"
+msgstr "ڕووکار: ڕووناک"
+
+msgid "Theme: Dark"
+msgstr "ڕووکار: تاریک"
+
+msgid "Theme: Live"
+msgstr "ڕووکار: زیندوو"

@@ -1,0 +1,218 @@
+# VAXP Sound Recorder — Arabic Translation (ar)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "مسجل الصوت"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "تبديل جودة التسجيل"
+
+msgid "Gate On"
+msgstr "البوابة مفعلة"
+
+msgid "Gate Off"
+msgstr "البوابة معطلة"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "تبديل بوابة ضوضاء الكلام"
+
+msgid "Gain {value}"
+msgstr "الكسب {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "فتح مجلد التسجيلات (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 كيلوهرتز ستيريو"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 كيلوهرتز أحادي"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 كيلوهرتز عالي الدقة"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "التسجيلات"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "لا توجد تسجيلات بعد.\nاضغط على الزر الأحمر للبدء."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "جاهز"
+
+msgid "● RECORDING"
+msgstr "● جاري التسجيل"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ متوقف مؤقتاً"
+
+msgid "▶ PLAYING"
+msgstr "▶ جاري التشغيل"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} كيلوهرتز • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "ستيريو"
+
+msgid "Mono"
+msgstr "أحادي"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "تسجيل استوديو جديد"
+
+msgid "Ready to Record"
+msgstr "جاهز للتسجيل"
+
+msgid "Click to Rename"
+msgstr "انقر لإعادة التسمية"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Delete Recording"
+msgstr "حذف التسجيل"
+
+msgid "Confirm Delete"
+msgstr "تأكيد الحذف"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "بدء التسجيل (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "إيقاف وحفظ التسجيل (Ctrl+R)"
+
+msgid "Resume"
+msgstr "استئناف"
+
+msgid "Pause"
+msgstr "إيقاف مؤقت"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "إيقاف مؤقت / استئناف التسجيل (Space)"
+
+msgid "Marker"
+msgstr "علامة"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "إضافة علامة فصل (M)"
+
+msgid "−5s"
+msgstr "−5 ث"
+
+msgid "Rewind 5 Seconds"
+msgstr "ترجيع 5 ثوانٍ"
+
+msgid "Play"
+msgstr "تشغيل"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "تشغيل / إيقاف مؤقت للتسجيل المحدد (Space)"
+
+msgid "+5s"
+msgstr "+5 ث"
+
+msgid "Forward 5 Seconds"
+msgstr "تقديم 5 ثوانٍ"
+
+msgid "Cycle Playback Speed"
+msgstr "تبديل سرعة التشغيل"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "تمت إضافة علامة فصل عند {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "تم وضع علامة فصل عند {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "تم حفظ التسجيل في ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "لم يتم تحديد تسجيل للتشغيل."
+
+msgid "Recording renamed."
+msgstr "تمت إعادة تسمية التسجيل."
+
+msgid "Invalid name or file already exists."
+msgstr "اسم غير صالح أو الملف موجود بالفعل."
+
+msgid "Recording deleted."
+msgstr "تم حذف التسجيل."
+
+msgid "Could not delete recording."
+msgstr "تعذر حذف التسجيل."
+
+msgid "Microphone unavailable: {error}"
+msgstr "الميكروفون غير متاح: {error}"
+
+msgid "PulseAudio error"
+msgstr "خطأ في PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "أوقف التسجيل قبل التشغيل."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "تسجيل WAV غير مدعوم أو تالف."
+
+# Global Menu — File
+msgid "_File"
+msgstr "ملف"
+
+msgid "Start / Stop _Recording"
+msgstr "بدء / إيقاف التسجيل"
+
+msgid "Open _Recordings Folder"
+msgstr "فتح مجلد التسجيلات"
+
+msgid "_Quit"
+msgstr "إنهاء"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "الصوت"
+
+msgid "Show _Library Sidebar"
+msgstr "إظهار الشريط الجانبي للمكتبة"
+
+msgid "Speech _Noise Gate"
+msgstr "بوابة ضوضاء الكلام"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "الجودة: 48 كيلوهرتز ستيريو"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "الجودة: 44.1 كيلوهرتز أحادي"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "الجودة: 96 كيلوهرتز عالي الدقة"
+
+msgid "Theme: System"
+msgstr "المظهر: النظام"
+
+msgid "Theme: Light"
+msgstr "المظهر: فاتح"
+
+msgid "Theme: Dark"
+msgstr "المظهر: داكن"
+
+msgid "Theme: Live"
+msgstr "المظهر: حي"
+

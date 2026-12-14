@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Kazakh Translation (kk_KZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: kk_KZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Дыбыс жазғыш"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Жазу сапасын ауыстыру"
+
+msgid "Gate On"
+msgstr "Шектегіш қосулы"
+
+msgid "Gate Off"
+msgstr "Шектегіш өшірулі"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Сөйлеу шу шектегішін ауыстыру"
+
+msgid "Gain {value}"
+msgstr "Күшейту {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Жазбалар қалтасын ашу (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 кГц Стерео"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 кГц Моно"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 кГц Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "ЖАЗБАЛАР"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Әзірге жазбалар жоқ.\nБастау үшін қызыл батырманы басыңыз."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "ДАЙЫН"
+
+msgid "● RECORDING"
+msgstr "● ЖАЗЫЛУДА"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ КІДІРТІЛДІ"
+
+msgid "▶ PLAYING"
+msgstr "▶ ОЙНАТЫЛУДА"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} кГц • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Стерео"
+
+msgid "Mono"
+msgstr "Моно"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Жаңа студиялық жазба"
+
+msgid "Ready to Record"
+msgstr "Жазуға дайын"
+
+msgid "Click to Rename"
+msgstr "Атын өзгерту үшін басыңыз"
+
+msgid "Save"
+msgstr "Сақтау"
+
+msgid "Delete Recording"
+msgstr "Жазбаны жою"
+
+msgid "Confirm Delete"
+msgstr "Жоюды растау"
+
+msgid "Cancel"
+msgstr "Болдырмау"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Жазуды бастау (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Жазуды тоқтату және сақтау (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Жалғастыру"
+
+msgid "Pause"
+msgstr "Кідірту"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Жазуды кідірту / жалғастыру (Space)"
+
+msgid "Marker"
+msgstr "Белгі"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Тарау белгісін қою (M)"
+
+msgid "−5s"
+msgstr "−5с"
+
+msgid "Rewind 5 Seconds"
+msgstr "5 секунд артқа айналдыру"
+
+msgid "Play"
+msgstr "Ойнату"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Таңдалған жазбаны ойнату / кідірту (Space)"
+
+msgid "+5s"
+msgstr "+5с"
+
+msgid "Forward 5 Seconds"
+msgstr "5 секунд алға айналдыру"
+
+msgid "Cycle Playback Speed"
+msgstr "Ойнату жылдамдығын ауыстыру"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Тарау белгісі {time} уақытында қосылды"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Тарау белгісі {time} уақытында қойылды"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Жазба ~/Recordings қалтасына сақталды"
+
+msgid "No recording selected to play."
+msgstr "Ойнату үшін жазба таңдалмады."
+
+msgid "Recording renamed."
+msgstr "Жазбаның аты өзгертілді."
+
+msgid "Invalid name or file already exists."
+msgstr "Атау жарамсыз немесе файл бұрыннан бар."
+
+msgid "Recording deleted."
+msgstr "Жазба жойылды."
+
+msgid "Could not delete recording."
+msgstr "Жазбаны жою мүмкін болмады."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Микрофон қолжетімсіз: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio қатесі"
+
+msgid "Stop recording before playing back."
+msgstr "Ойнату алдында жазуды тоқтатыңыз."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Қолдау көрсетілмейтін немесе бүлінген WAV жазбасы."
+
+# Global Menu — File
+msgid "_File"
+msgstr "Файл"
+
+msgid "Start / Stop _Recording"
+msgstr "Жазуды бастау / тоқтату"
+
+msgid "Open _Recordings Folder"
+msgstr "Жазбалар қалтасын ашу"
+
+msgid "_Quit"
+msgstr "Шығу"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "Аудио"
+
+msgid "Show _Library Sidebar"
+msgstr "Кітапхана бүйір тақтасын көрсету"
+
+msgid "Speech _Noise Gate"
+msgstr "Сөйлеу шу шектегіші"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Сапасы: 48 кГц Стерео"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Сапасы: 44.1 кГц Моно"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Сапасы: 96 кГц Hi-Res"
+
+msgid "Theme: System"
+msgstr "Тақырып: Жүйелік"
+
+msgid "Theme: Light"
+msgstr "Тақырып: Ашық"
+
+msgid "Theme: Dark"
+msgstr "Тақырып: Қараңғы"
+
+msgid "Theme: Live"
+msgstr "Тақырып: Тікелей"

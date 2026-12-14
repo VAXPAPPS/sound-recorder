@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Swedish Translation (sv_SE)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Ljudinspelare"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Växla inspelningskvalitet"
+
+msgid "Gate On"
+msgstr "Gate på"
+
+msgid "Gate Off"
+msgstr "Gate av"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Växla brusgrind för tal"
+
+msgid "Gain {value}"
+msgstr "Gain {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Öppna inspelningsmappen (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44,1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "INSPELNINGAR"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Inga inspelningar än.\nTryck på den röda knappen för att börja."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "REDO"
+
+msgid "● RECORDING"
+msgstr "● SPELAR IN"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ PAUSAD"
+
+msgid "▶ PLAYING"
+msgstr "▶ SPELAR UPP"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Ny studioinspelning"
+
+msgid "Ready to Record"
+msgstr "Redo att spela in"
+
+msgid "Click to Rename"
+msgstr "Klicka för att byta namn"
+
+msgid "Save"
+msgstr "Spara"
+
+msgid "Delete Recording"
+msgstr "Ta bort inspelning"
+
+msgid "Confirm Delete"
+msgstr "Bekräfta borttagning"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Starta inspelning (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Stoppa och spara inspelning (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Återuppta"
+
+msgid "Pause"
+msgstr "Pausa"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Pausa / återuppta inspelning (Space)"
+
+msgid "Marker"
+msgstr "Markör"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Lägg till kapitelmarkör (M)"
+
+msgid "−5s"
+msgstr "−5s"
+
+msgid "Rewind 5 Seconds"
+msgstr "Spola tillbaka 5 sekunder"
+
+msgid "Play"
+msgstr "Spela"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Spela / pausa vald inspelning (Space)"
+
+msgid "+5s"
+msgstr "+5s"
+
+msgid "Forward 5 Seconds"
+msgstr "Spola framåt 5 sekunder"
+
+msgid "Cycle Playback Speed"
+msgstr "Växla uppspelningshastighet"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Kapitelmarkör tillagd vid {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Kapitelmarkör infogad vid {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Inspelning sparad i ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Ingen inspelning vald för uppspelning."
+
+msgid "Recording renamed."
+msgstr "Inspelningen har bytt namn."
+
+msgid "Invalid name or file already exists."
+msgstr "Ogiltigt namn eller så finns filen redan."
+
+msgid "Recording deleted."
+msgstr "Inspelning borttagen."
+
+msgid "Could not delete recording."
+msgstr "Kunde inte ta bort inspelningen."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Mikrofonen är inte tillgänglig: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio-fel"
+
+msgid "Stop recording before playing back."
+msgstr "Stoppa inspelningen före uppspelning."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "WAV-inspelningen stöds inte eller är skadad."
+
+# Global Menu — File
+msgid "_File"
+msgstr "Arkiv"
+
+msgid "Start / Stop _Recording"
+msgstr "Starta / stoppa inspelning"
+
+msgid "Open _Recordings Folder"
+msgstr "Öppna inspelningsmappen"
+
+msgid "_Quit"
+msgstr "Avsluta"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "Ljud"
+
+msgid "Show _Library Sidebar"
+msgstr "Visa bibliotekets sidofält"
+
+msgid "Speech _Noise Gate"
+msgstr "Brusgrind för tal"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Kvalitet: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Kvalitet: 44,1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Kvalitet: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Ljust"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mörkt"
+
+msgid "Theme: Live"
+msgstr "Tema: Live"

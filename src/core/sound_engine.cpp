@@ -2,6 +2,7 @@
 /// @brief Studio-grade PulseAudio recording, safe RIFF/WAV streaming, markers, and playback engine.
 
 #include "core/sound_engine.hpp"
+#include "core/i18n.hpp"
 
 #include <pulse/error.h>
 #include <pulse/simple.h>
@@ -215,13 +216,13 @@ SoundEngine::~SoundEngine() {
     stopPlayback();
 }
 
-const char* SoundEngine::presetLabel(QualityPreset p) noexcept {
+std::string SoundEngine::presetLabel(QualityPreset p) {
     switch (p) {
-        case QualityPreset::StudioStereo: return "48 kHz Stereo";
-        case QualityPreset::VoiceMono:    return "44.1 kHz Mono";
-        case QualityPreset::HiResStereo:  return "96 kHz Hi-Res";
+        case QualityPreset::StudioStereo: return i18n::tr("48 kHz Stereo");
+        case QualityPreset::VoiceMono:    return i18n::tr("44.1 kHz Mono");
+        case QualityPreset::HiResStereo:  return i18n::tr("96 kHz Hi-Res");
     }
-    return "48 kHz Stereo";
+    return i18n::tr("48 kHz Stereo");
 }
 
 std::string SoundEngine::formatDuration(double sec, bool show_tenths) {
@@ -280,7 +281,9 @@ bool SoundEngine::startRecording(QualityPreset preset, std::string& out_error) {
     pa_simple* probe = pa_simple_new(nullptr, "VAXP Sound Recorder", PA_STREAM_RECORD,
                                      nullptr, "Mic Check", &ss, nullptr, nullptr, &pa_err);
     if (!probe) {
-        out_error = std::string("Microphone unavailable: ") + (pa_strerror(pa_err) ? pa_strerror(pa_err) : "PulseAudio error");
+        out_error = i18n::tr("Microphone unavailable: {error}", {
+            {"error", pa_strerror(pa_err) ? pa_strerror(pa_err) : i18n::tr("PulseAudio error")},
+        });
         return false;
     }
     pa_simple_free(probe);
@@ -456,14 +459,14 @@ std::vector<double> SoundEngine::liveMarkersSnapshot() {
 
 bool SoundEngine::playFile(const std::string& path, std::string& out_error) {
     if (rec_active_.load(std::memory_order_acquire)) {
-        out_error = "Stop recording before playing back.";
+        out_error = i18n::tr("Stop recording before playing back.");
         return false;
     }
     stopPlayback();
 
     WavInfo info = parseWavFile(path);
     if (!info.valid) {
-        out_error = "Unsupported or corrupted WAV recording.";
+        out_error = i18n::tr("Unsupported or corrupted WAV recording.");
         return false;
     }
 

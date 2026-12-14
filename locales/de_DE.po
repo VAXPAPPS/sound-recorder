@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — German Translation (de_DE)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Audiorekorder"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Aufnahmequalität durchschalten"
+
+msgid "Gate On"
+msgstr "Gate Ein"
+
+msgid "Gate Off"
+msgstr "Gate Aus"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Sprach-Noise-Gate umschalten"
+
+msgid "Gain {value}"
+msgstr "Pegel {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Aufnahmeordner öffnen (Strg+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44,1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "AUFNAHMEN"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Noch keine Aufnahmen.\nZum Starten rote Taste drücken."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "BEREIT"
+
+msgid "● RECORDING"
+msgstr "● AUFNAHME"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ PAUSIERT"
+
+msgid "▶ PLAYING"
+msgstr "▶ WIEDERGABE"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Neue Studioaufnahme"
+
+msgid "Ready to Record"
+msgstr "Bereit zur Aufnahme"
+
+msgid "Click to Rename"
+msgstr "Zum Umbenennen klicken"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Delete Recording"
+msgstr "Aufnahme löschen"
+
+msgid "Confirm Delete"
+msgstr "Löschen bestätigen"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Aufnahme starten (Strg+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Aufnahme stoppen & speichern (Strg+R)"
+
+msgid "Resume"
+msgstr "Fortsetzen"
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Aufnahme pausieren / fortsetzen (Leertaste)"
+
+msgid "Marker"
+msgstr "Marker"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Kapitelmarke setzen (M)"
+
+msgid "−5s"
+msgstr "−5 s"
+
+msgid "Rewind 5 Seconds"
+msgstr "5 Sekunden zurückspulen"
+
+msgid "Play"
+msgstr "Wiedergabe"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Ausgewählte Aufnahme wiedergeben / pausieren (Leertaste)"
+
+msgid "+5s"
+msgstr "+5 s"
+
+msgid "Forward 5 Seconds"
+msgstr "5 Sekunden vorspulen"
+
+msgid "Cycle Playback Speed"
+msgstr "Wiedergabegeschwindigkeit durchschalten"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Kapitelmarke hinzugefügt bei {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Kapitelmarke gesetzt bei {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Aufnahme gespeichert unter ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Keine Aufnahme zur Wiedergabe ausgewählt."
+
+msgid "Recording renamed."
+msgstr "Aufnahme umbenannt."
+
+msgid "Invalid name or file already exists."
+msgstr "Ungültiger Name oder Datei existiert bereits."
+
+msgid "Recording deleted."
+msgstr "Aufnahme gelöscht."
+
+msgid "Could not delete recording."
+msgstr "Aufnahme konnte nicht gelöscht werden."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Mikrofon nicht verfügbar: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio-Fehler"
+
+msgid "Stop recording before playing back."
+msgstr "Aufnahme vor der Wiedergabe stoppen."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Nicht unterstützte oder beschädigte WAV-Aufnahme."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Datei"
+
+msgid "Start / Stop _Recording"
+msgstr "Aufnahme sta_rten / stoppen"
+
+msgid "Open _Recordings Folder"
+msgstr "Aufnahme_ordner öffnen"
+
+msgid "_Quit"
+msgstr "_Beenden"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Audio"
+
+msgid "Show _Library Sidebar"
+msgstr "_Bibliothek-Seitenleiste anzeigen"
+
+msgid "Speech _Noise Gate"
+msgstr "Sprach-_Noise-Gate"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Qualität: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Qualität: 44,1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Qualität: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Design: System"
+
+msgid "Theme: Light"
+msgstr "Design: Hell"
+
+msgid "Theme: Dark"
+msgstr "Design: Dunkel"
+
+msgid "Theme: Live"
+msgstr "Design: Live"

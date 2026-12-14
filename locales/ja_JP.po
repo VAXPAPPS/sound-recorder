@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Japanese Translation (ja_JP)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: ja_JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "サウンドレコーダー"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "録音品質を切り替え"
+
+msgid "Gate On"
+msgstr "ゲート オン"
+
+msgid "Gate Off"
+msgstr "ゲート オフ"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "音声ノイズゲートを切り替え"
+
+msgid "Gain {value}"
+msgstr "ゲイン {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "録音フォルダーを開く (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz ステレオ"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz モノラル"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz ハイレゾ"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "録音一覧"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "録音がまだありません。\n赤いボタンを押して開始します。"
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "待機中"
+
+msgid "● RECORDING"
+msgstr "● 録音中"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ 一時停止"
+
+msgid "▶ PLAYING"
+msgstr "▶ 再生中"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "ステレオ"
+
+msgid "Mono"
+msgstr "モノラル"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "新規スタジオ録音"
+
+msgid "Ready to Record"
+msgstr "録音準備完了"
+
+msgid "Click to Rename"
+msgstr "クリックして名前を変更"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Delete Recording"
+msgstr "録音を削除"
+
+msgid "Confirm Delete"
+msgstr "削除の確認"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "録音開始 (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "録音を停止して保存 (Ctrl+R)"
+
+msgid "Resume"
+msgstr "再開"
+
+msgid "Pause"
+msgstr "一時停止"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "録音を一時停止 / 再開 (Space)"
+
+msgid "Marker"
+msgstr "マーカー"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "チャプターマーカーを追加 (M)"
+
+msgid "−5s"
+msgstr "−5秒"
+
+msgid "Rewind 5 Seconds"
+msgstr "5秒巻き戻し"
+
+msgid "Play"
+msgstr "再生"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "選択した録音を再生 / 一時停止 (Space)"
+
+msgid "+5s"
+msgstr "+5秒"
+
+msgid "Forward 5 Seconds"
+msgstr "5秒早送り"
+
+msgid "Cycle Playback Speed"
+msgstr "再生速度を切り替え"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "{time} にチャプターマーカーを追加しました"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "{time} にチャプターマーカーを配置しました"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "録音を ~/Recordings に保存しました"
+
+msgid "No recording selected to play."
+msgstr "再生する録音が選択されていません。"
+
+msgid "Recording renamed."
+msgstr "録音の名前を変更しました。"
+
+msgid "Invalid name or file already exists."
+msgstr "名前が無効か、ファイルが既に存在します。"
+
+msgid "Recording deleted."
+msgstr "録音を削除しました。"
+
+msgid "Could not delete recording."
+msgstr "録音を削除できませんでした。"
+
+msgid "Microphone unavailable: {error}"
+msgstr "マイクを利用できません: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio エラー"
+
+msgid "Stop recording before playing back."
+msgstr "再生する前に録音を停止してください。"
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "未対応または破損した WAV 録音ファイルです。"
+
+# Global Menu — File
+msgid "_File"
+msgstr "ファイル(_F)"
+
+msgid "Start / Stop _Recording"
+msgstr "録音の開始 / 停止(_R)"
+
+msgid "Open _Recordings Folder"
+msgstr "録音フォルダーを開く(_R)"
+
+msgid "_Quit"
+msgstr "終了(_Q)"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "オーディオ(_A)"
+
+msgid "Show _Library Sidebar"
+msgstr "ライブラリサイドバーを表示(_L)"
+
+msgid "Speech _Noise Gate"
+msgstr "音声ノイズゲート(_N)"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "品質: 48 kHz ステレオ"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "品質: 44.1 kHz モノラル"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "品質: 96 kHz ハイレゾ"
+
+msgid "Theme: System"
+msgstr "テーマ: システム"
+
+msgid "Theme: Light"
+msgstr "テーマ: ライト"
+
+msgid "Theme: Dark"
+msgstr "テーマ: ダーク"
+
+msgid "Theme: Live"
+msgstr "テーマ: ライブ"

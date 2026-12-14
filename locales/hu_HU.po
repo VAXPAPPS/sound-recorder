@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Hungarian Translation (hu_HU)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Hangrögzítő"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Felvételi minőség váltása"
+
+msgid "Gate On"
+msgstr "Zajzár be"
+
+msgid "Gate Off"
+msgstr "Zajzár ki"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Beszédzajzár kapcsolása"
+
+msgid "Gain {value}"
+msgstr "Erősítés: {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Felvételek mappa megnyitása (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Sztereó"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Monó"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "FELVÉTELEK"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Még nincsenek felvételek.\nAz indításhoz nyomja meg a piros gombot."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "KÉSZ"
+
+msgid "● RECORDING"
+msgstr "● FELVÉTEL"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ SZÜNETELTETVE"
+
+msgid "▶ PLAYING"
+msgstr "▶ LEJÁTSZÁS"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Sztereó"
+
+msgid "Mono"
+msgstr "Monó"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Új stúdiófelvétel"
+
+msgid "Ready to Record"
+msgstr "Felvételre kész"
+
+msgid "Click to Rename"
+msgstr "Kattintson az átnevezéshez"
+
+msgid "Save"
+msgstr "Mentés"
+
+msgid "Delete Recording"
+msgstr "Felvétel törlése"
+
+msgid "Confirm Delete"
+msgstr "Törlés megerősítése"
+
+msgid "Cancel"
+msgstr "Mégse"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Felvétel indítása (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Felvétel leállítása és mentése (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Folytatás"
+
+msgid "Pause"
+msgstr "Szünet"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Rögzítés szüneteltetése / folytatása (Space)"
+
+msgid "Marker"
+msgstr "Jelölő"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Fejezetjelölő elhelyezése (M)"
+
+msgid "−5s"
+msgstr "−5 mp"
+
+msgid "Rewind 5 Seconds"
+msgstr "Visszatekerés 5 másodperccel"
+
+msgid "Play"
+msgstr "Lejátszás"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Kijelölt felvétel lejátszása / szüneteltetése (Space)"
+
+msgid "+5s"
+msgstr "+5 mp"
+
+msgid "Forward 5 Seconds"
+msgstr "Előretekerés 5 másodperccel"
+
+msgid "Cycle Playback Speed"
+msgstr "Lejátszási sebesség váltása"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Fejezetjelölő hozzáadva ekkor: {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Fejezetjelölő elhelyezve ekkor: {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Felvétel elmentve ide: ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Nincs kijelölt felvétel a lejátszáshoz."
+
+msgid "Recording renamed."
+msgstr "Felvétel átnevezve."
+
+msgid "Invalid name or file already exists."
+msgstr "Érvénytelen név, vagy a fájl már létezik."
+
+msgid "Recording deleted."
+msgstr "Felvétel törölve."
+
+msgid "Could not delete recording."
+msgstr "A felvételt nem sikerült törölni."
+
+msgid "Microphone unavailable: {error}"
+msgstr "A mikrofon nem érhető el: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio-hiba"
+
+msgid "Stop recording before playing back."
+msgstr "Lejátszás előtt állítsa le a felvételt."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Nem támogatott vagy sérült WAV-felvétel."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Fájl"
+
+msgid "Start / Stop _Recording"
+msgstr "_Felvétel indítása / leállítása"
+
+msgid "Open _Recordings Folder"
+msgstr "Felvételek _mappájának megnyitása"
+
+msgid "_Quit"
+msgstr "_Kilépés"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Hang"
+
+msgid "Show _Library Sidebar"
+msgstr "_Könyvtár oldalsáv megjelenítése"
+
+msgid "Speech _Noise Gate"
+msgstr "Beszéd_zajzár"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Minőség: 48 kHz Sztereó"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Minőség: 44.1 kHz Monó"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Minőség: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Téma: Rendszer"
+
+msgid "Theme: Light"
+msgstr "Téma: Világos"
+
+msgid "Theme: Dark"
+msgstr "Téma: Sötét"
+
+msgid "Theme: Live"
+msgstr "Téma: Élő"

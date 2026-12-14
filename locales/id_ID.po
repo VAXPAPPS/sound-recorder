@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Indonesian Translation (id_ID)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Perekam Suara"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Ganti Kualitas Perekaman"
+
+msgid "Gate On"
+msgstr "Gate Aktif"
+
+msgid "Gate Off"
+msgstr "Gate Nonaktif"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Alihkan Noise Gate Ucapan"
+
+msgid "Gain {value}"
+msgstr "Gain {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Buka Folder Rekaman (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "REKAMAN"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Belum ada rekaman.\nTekan tombol merah untuk memulai."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "SIAP"
+
+msgid "● RECORDING"
+msgstr "● MEREKAM"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ DIJEDA"
+
+msgid "▶ PLAYING"
+msgstr "▶ MEMUTAR"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Rekaman Studio Baru"
+
+msgid "Ready to Record"
+msgstr "Siap Merekam"
+
+msgid "Click to Rename"
+msgstr "Klik untuk Ganti Nama"
+
+msgid "Save"
+msgstr "Simpan"
+
+msgid "Delete Recording"
+msgstr "Hapus Rekaman"
+
+msgid "Confirm Delete"
+msgstr "Konfirmasi Hapus"
+
+msgid "Cancel"
+msgstr "Batal"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Mulai Merekam (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Hentikan & Simpan Rekaman (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Lanjutkan"
+
+msgid "Pause"
+msgstr "Jeda"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Jeda / Lanjutkan Perekaman (Space)"
+
+msgid "Marker"
+msgstr "Penanda"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Tambahkan Penanda Bab (M)"
+
+msgid "−5s"
+msgstr "−5d"
+
+msgid "Rewind 5 Seconds"
+msgstr "Mundur 5 Detik"
+
+msgid "Play"
+msgstr "Putar"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Putar / Jeda Rekaman Terpilih (Space)"
+
+msgid "+5s"
+msgstr "+5d"
+
+msgid "Forward 5 Seconds"
+msgstr "Maju 5 Detik"
+
+msgid "Cycle Playback Speed"
+msgstr "Ganti Kecepatan Pemutaran"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Penanda bab ditambahkan pada {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Penanda bab ditandai pada {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Rekaman disimpan ke ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Tidak ada rekaman yang dipilih untuk diputar."
+
+msgid "Recording renamed."
+msgstr "Nama rekaman diubah."
+
+msgid "Invalid name or file already exists."
+msgstr "Nama tidak valid atau berkas sudah ada."
+
+msgid "Recording deleted."
+msgstr "Rekaman dihapus."
+
+msgid "Could not delete recording."
+msgstr "Tidak dapat menghapus rekaman."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Mikrofon tidak tersedia: {error}"
+
+msgid "PulseAudio error"
+msgstr "Galat PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "Hentikan perekaman sebelum memutar ulang."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Rekaman WAV tidak didukung atau rusak."
+
+# Global Menu — File
+msgid "_File"
+msgstr "Berkas"
+
+msgid "Start / Stop _Recording"
+msgstr "Mulai / Hentikan Perekaman"
+
+msgid "Open _Recordings Folder"
+msgstr "Buka Folder Rekaman"
+
+msgid "_Quit"
+msgstr "Keluar"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "Audio"
+
+msgid "Show _Library Sidebar"
+msgstr "Tampilkan Bilah Sisi Pustaka"
+
+msgid "Speech _Noise Gate"
+msgstr "Noise Gate Ucapan"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Kualitas: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Kualitas: 44.1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Kualitas: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Terang"
+
+msgid "Theme: Dark"
+msgstr "Tema: Gelap"
+
+msgid "Theme: Live"
+msgstr "Tema: Langsung"

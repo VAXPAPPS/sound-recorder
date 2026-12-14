@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Korean Translation (ko_KR)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "사운드 레코더"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "녹음 음질 전환"
+
+msgid "Gate On"
+msgstr "게이트 켜짐"
+
+msgid "Gate Off"
+msgstr "게이트 꺼짐"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "음성 노이즈 게이트 전환"
+
+msgid "Gain {value}"
+msgstr "게인 {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "녹음 폴더 열기 (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz 스테레오"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz 모노"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz 고해상도(Hi-Res)"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "녹음 목록"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "아직 녹음된 파일이 없습니다.\n빨간색 버튼을 눌러 시작하세요."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "준비됨"
+
+msgid "● RECORDING"
+msgstr "● 녹음 중"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ 일시 정지"
+
+msgid "▶ PLAYING"
+msgstr "▶ 재생 중"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "스테레오"
+
+msgid "Mono"
+msgstr "모노"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "새 스튜디오 녹음"
+
+msgid "Ready to Record"
+msgstr "녹음 준비 완료"
+
+msgid "Click to Rename"
+msgstr "클릭하여 이름 변경"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Delete Recording"
+msgstr "녹음 삭제"
+
+msgid "Confirm Delete"
+msgstr "삭제 확인"
+
+msgid "Cancel"
+msgstr "취소"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "녹음 시작 (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "녹음 중지 및 저장 (Ctrl+R)"
+
+msgid "Resume"
+msgstr "계속"
+
+msgid "Pause"
+msgstr "일시 정지"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "녹음 일시 정지 / 계속 (Space)"
+
+msgid "Marker"
+msgstr "마커"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "챕터 마커 추가 (M)"
+
+msgid "−5s"
+msgstr "−5초"
+
+msgid "Rewind 5 Seconds"
+msgstr "5초 되감기"
+
+msgid "Play"
+msgstr "재생"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "선택한 녹음 재생 / 일시 정지 (Space)"
+
+msgid "+5s"
+msgstr "+5초"
+
+msgid "Forward 5 Seconds"
+msgstr "5초 앞으로"
+
+msgid "Cycle Playback Speed"
+msgstr "재생 속도 전환"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "{time}에 챕터 마커가 추가되었습니다"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "{time}에 챕터 마커를 배치했습니다"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "녹음이 ~/Recordings에 저장되었습니다"
+
+msgid "No recording selected to play."
+msgstr "재생할 녹음이 선택되지 않았습니다."
+
+msgid "Recording renamed."
+msgstr "녹음 이름이 변경되었습니다."
+
+msgid "Invalid name or file already exists."
+msgstr "잘못된 이름이거나 파일이 이미 존재합니다."
+
+msgid "Recording deleted."
+msgstr "녹음이 삭제되었습니다."
+
+msgid "Could not delete recording."
+msgstr "녹음을 삭제할 수 없습니다."
+
+msgid "Microphone unavailable: {error}"
+msgstr "마이크를 사용할 수 없음: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio 오류"
+
+msgid "Stop recording before playing back."
+msgstr "재생하기 전에 녹음을 중지하세요."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "지원되지 않거나 손상된 WAV 녹음 파일입니다."
+
+# Global Menu — File
+msgid "_File"
+msgstr "파일(_F)"
+
+msgid "Start / Stop _Recording"
+msgstr "녹음 시작 / 중지(_R)"
+
+msgid "Open _Recordings Folder"
+msgstr "녹음 폴더 열기(_R)"
+
+msgid "_Quit"
+msgstr "종료(_Q)"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "오디오(_A)"
+
+msgid "Show _Library Sidebar"
+msgstr "라이브러리 사이드바 표시(_L)"
+
+msgid "Speech _Noise Gate"
+msgstr "음성 노이즈 게이트(_N)"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "음질: 48 kHz 스테레오"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "음질: 44.1 kHz 모노"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "음질: 96 kHz 고해상도(Hi-Res)"
+
+msgid "Theme: System"
+msgstr "테마: 시스템"
+
+msgid "Theme: Light"
+msgstr "테마: 라이트"
+
+msgid "Theme: Dark"
+msgstr "테마: 다크"
+
+msgid "Theme: Live"
+msgstr "테마: 라이브"

@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Catalan Translation (ca_ES)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: ca_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Gravadora de so"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Canvia la qualitat d'enregistrament"
+
+msgid "Gate On"
+msgstr "Porta activa"
+
+msgid "Gate Off"
+msgstr "Porta inactiva"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Commuta la porta de soroll vocal"
+
+msgid "Gain {value}"
+msgstr "Guany {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Obre la carpeta d'enregistraments (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Estèreo"
+
+msgid "44.1 kHz Mono"
+msgstr "44,1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Alta Resolució"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "ENREGISTRAMENTS"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Encara no hi ha enregistraments.\nPremeu el botó vermell per començar."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "LLEST"
+
+msgid "● RECORDING"
+msgstr "● ENREGISTRANT"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ EN PAUSA"
+
+msgid "▶ PLAYING"
+msgstr "▶ REPRODUINT"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Estèreo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Nou enregistrament d'estudi"
+
+msgid "Ready to Record"
+msgstr "Llest per enregistrar"
+
+msgid "Click to Rename"
+msgstr "Feu clic per canviar el nom"
+
+msgid "Save"
+msgstr "Desa"
+
+msgid "Delete Recording"
+msgstr "Suprimeix l'enregistrament"
+
+msgid "Confirm Delete"
+msgstr "Confirma la supressió"
+
+msgid "Cancel"
+msgstr "Cancel·la"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Inicia l'enregistrament (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Atura i desa l'enregistrament (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Reprèn"
+
+msgid "Pause"
+msgstr "Pausa"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Pausa / reprèn la captura (Espai)"
+
+msgid "Marker"
+msgstr "Marcador"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Insereix un marcador de capítol (M)"
+
+msgid "−5s"
+msgstr "−5 s"
+
+msgid "Rewind 5 Seconds"
+msgstr "Retrocedeix 5 segons"
+
+msgid "Play"
+msgstr "Reprodueix"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Reprodueix / pausa l'enregistrament seleccionat (Espai)"
+
+msgid "+5s"
+msgstr "+5 s"
+
+msgid "Forward 5 Seconds"
+msgstr "Avança 5 segons"
+
+msgid "Cycle Playback Speed"
+msgstr "Canvia la velocitat de reproducció"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Marcador de capítol afegit a {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Marcador de capítol inserit a {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Enregistrament desat a ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "No s'ha seleccionat cap enregistrament per reproduir."
+
+msgid "Recording renamed."
+msgstr "S'ha canviat el nom de l'enregistrament."
+
+msgid "Invalid name or file already exists."
+msgstr "Nom no vàlid o el fitxer ja existeix."
+
+msgid "Recording deleted."
+msgstr "Enregistrament suprimit."
+
+msgid "Could not delete recording."
+msgstr "No s'ha pogut suprimir l'enregistrament."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Micròfon no disponible: {error}"
+
+msgid "PulseAudio error"
+msgstr "Error de PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "Atureu l'enregistrament abans de reproduir."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Enregistrament WAV no compatible o malmès."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Fitxer"
+
+msgid "Start / Stop _Recording"
+msgstr "Inicia / atura l'en_registrament"
+
+msgid "Open _Recordings Folder"
+msgstr "Obre la carpeta d'en_registraments"
+
+msgid "_Quit"
+msgstr "_Surt"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Àudio"
+
+msgid "Show _Library Sidebar"
+msgstr "Mostra la barra lateral de la _biblioteca"
+
+msgid "Speech _Noise Gate"
+msgstr "_Porta de soroll vocal"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Qualitat: 48 kHz Estèreo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Qualitat: 44,1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Qualitat: 96 kHz Alta Resolució"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Clar"
+
+msgid "Theme: Dark"
+msgstr "Tema: Fosc"
+
+msgid "Theme: Live"
+msgstr "Tema: Dinàmic"

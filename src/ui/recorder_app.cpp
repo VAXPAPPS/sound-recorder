@@ -5,6 +5,7 @@
 #include "ui/recorder_app.hpp"
 #include "ui/recorder_canvas.hpp"
 #include "core/global_menu_exporter.hpp"
+#include "core/i18n.hpp"
 #include "core/sound_engine.hpp"
 
 #include "enki/animation/ticker.hpp"
@@ -38,12 +39,25 @@ using namespace enki;
 
 namespace {
 
-WidgetPtr makeEllipsisText(std::string str, TextStyle style, TextAlign align = TextAlign::Start) {
+WidgetPtr makeDirText(std::string str, TextStyle style, TextDirection dir) {
+    auto t = text(std::move(str), std::move(style));
+    t->text_direction = dir;
+    return t;
+}
+
+std::vector<WidgetPtr> maybeMirror(std::vector<WidgetPtr> items, bool rtl) {
+    if (rtl) std::reverse(items.begin(), items.end());
+    return items;
+}
+
+WidgetPtr makeEllipsisText(std::string str, TextStyle style, TextAlign align = TextAlign::Start,
+                           TextDirection dir = TextDirection::LTR) {
     auto t = std::make_shared<Text>(std::move(str), std::move(style));
-    t->max_lines  = 1;
-    t->overflow   = TextOverflow::Ellipsis;
-    t->soft_wrap  = false;
-    t->text_align = align;
+    t->max_lines      = 1;
+    t->overflow       = TextOverflow::Ellipsis;
+    t->soft_wrap      = false;
+    t->text_align     = align;
+    t->text_direction = dir;
     return t;
 }
 
@@ -160,6 +174,13 @@ public:
         refreshLibrary();
         menu_exporter_.start(currentMenuState());
 
+        locale_slot_ = I18n::onLocaleChanged().connect([this](const Locale&) {
+            if (mounted()) {
+                menu_exporter_.sync_state(currentMenuState());
+                setState([] {});
+            }
+        });
+
         if (auto* plat = Platform::instance()) {
             text_slot_ = plat->onTextInput().connect([this](std::string_view utf8) {
                 if (!mounted() || !renaming_ || utf8.empty()) return;
@@ -208,7 +229,9 @@ public:
                 } else if (key == 'm' || key == 'M') {
                     if (engine_.isRecording()) {
                         engine_.addMarker();
-                        showToast("Chapter marker added at " + SoundEngine::formatDuration(engine_.recordingElapsed(), true), false);
+                        showToast(i18n::tr("Chapter marker added at {time}", {
+                            {"time", SoundEngine::formatDuration(engine_.recordingElapsed(), true)},
+                        }), false);
                     }
                 } else if (key == ' ') {
                     if (engine_.isRecording()) {
@@ -323,6 +346,10 @@ public:
     }
 
     void dispose() override {
+        if (locale_slot_ != 0) {
+            I18n::onLocaleChanged().disconnect(locale_slot_);
+            locale_slot_ = 0;
+        }
         if (frame_cb_ != 0) {
             SchedulerBinding::instance().removeFrameCallback(frame_cb_);
             frame_cb_ = 0;
@@ -339,7 +366,11 @@ public:
 
     WidgetPtr build(BuildContext&) override {
         return themeBuilder([this](BuildContext&, const ThemeData& theme) -> WidgetPtr {
+            menu_exporter_.sync_state(currentMenuState());
+
             const bool dark   = theme.is_dark;
+            const bool rtl    = i18n::is_rtl();
+            const TextDirection dir = i18n::text_direction();
             const bool rec    = engine_.isRecording();
             const bool paused = engine_.isRecordingPaused();
             const bool play   = engine_.isPlaying();
@@ -350,7 +381,7 @@ public:
                 .child = row({
                     .align_items = Align::Center,
                     .gap = 10.0f,
-                    .children = {
+                    .children = maybeMirror({
                         // Sidebar toggle — intentionally NO tooltip
                         gestureDetector({
                             .child = container({
@@ -365,12 +396,12 @@ public:
                             }),
                             .on_tap = [this]() { toggleSidebar(); },
                         }),
-                        makeEllipsisText("Sound Recorder", {
+                        makeEllipsisText(i18n::tr("Sound Recorder"), {
                             .color = theme.text,
                             .font_size = 13.5f,
                             .font_weight = FontWeight::Bold,
-                        }),
-                    },
+                        }, TextAlign::Start, dir),
+                    }, rtl),
                 }),
             });
 
@@ -386,13 +417,13 @@ public:
                         .align = Alignment::Center,
                         .height = 28_px,
                         .padding = StyleInsets::symmetric(0.0f, 10.0f),
-                        .child = text(SoundEngine::presetLabel(preset_), {
+                        .child = makeDirText(SoundEngine::presetLabel(preset_), {
                             .color = theme.text,
                             .font_size = 11.5f,
                             .font_weight = FontWeight::Medium,
-                        }),
+                        }, dir),
                     }),
-                    "Cycle Recording Quality",
+                    i18n::tr("Cycle Recording Quality"),
                     transparentTooltipStyle(theme)),
                 .on_tap = [this]() {
                     if (engine_.isRecording()) return;
@@ -414,13 +445,13 @@ public:
                         .align = Alignment::Center,
                         .height = 28_px,
                         .padding = StyleInsets::symmetric(0.0f, 10.0f),
-                        .child = text(gate_on ? "Gate On" : "Gate Off", {
+                        .child = makeDirText(gate_on ? i18n::tr("Gate On") : i18n::tr("Gate Off"), {
                             .color = gate_on ? theme.accent : theme.disabled_text,
                             .font_size = 11.5f,
                             .font_weight = FontWeight::Bold,
-                        }),
+                        }, dir),
                     }),
-                    "Toggle Speech Noise Gate",
+                    i18n::tr("Toggle Speech Noise Gate"),
                     transparentTooltipStyle(theme)),
                 .on_tap = [this]() {
                     engine_.setNoiseGate(!engine_.noiseGate());
@@ -444,7 +475,7 @@ public:
                             .child = text("−", {.color = theme.text, .font_size = 13.0f, .font_weight = FontWeight::Bold}),
                             .on_tap = [this]() { engine_.setInputGain(engine_.inputGain() - 0.2f); setState([] {}); },
                         }),
-                        text(std::string("Gain ") + gain_buf, {.color = theme.text, .font_size = 11.0f, .font_weight = FontWeight::Bold}),
+                        makeDirText(i18n::tr("Gain {value}", {{"value", gain_buf}}), {.color = theme.text, .font_size = 11.0f, .font_weight = FontWeight::Bold}, dir),
                         gestureDetector({
                             .child = text("+", {.color = theme.text, .font_size = 13.0f, .font_weight = FontWeight::Bold}),
                             .on_tap = [this]() { engine_.setInputGain(engine_.inputGain() + 0.2f); setState([] {}); },
@@ -464,7 +495,7 @@ public:
                         .height = 28_px,
                         .child = gfx::folderGlyph(theme.text, 14.0f),
                     }),
-                    "Open Recordings Folder (Ctrl+O)",
+                    i18n::tr("Open Recordings Folder (Ctrl+O)"),
                     transparentTooltipStyle(theme)),
                 .on_tap = []() { SoundEngine::openRecordingsFolder(); },
             });
@@ -472,7 +503,7 @@ public:
             WidgetPtr controls_cluster = row({
                 .align_items = Align::Center,
                 .gap = 8.0f,
-                .children = {preset_pill, gate_pill, gain_cluster, folder_btn},
+                .children = maybeMirror({preset_pill, gate_pill, gain_cluster, folder_btn}, rtl),
             });
 
             float cur_w = last_win_w_;
@@ -518,7 +549,7 @@ public:
             WidgetPtr foreground = row({
                 .width = StyleValue::percent(100.0f),
                 .height = StyleValue::percent(100.0f),
-                .children = {sidebar_w, stage_w},
+                .children = maybeMirror({sidebar_w, stage_w}, rtl),
             });
 
             WidgetPtr body = Stack{
@@ -542,7 +573,7 @@ public:
                 .content = body,
                 .titlebar_leading = leading,
                 .titlebar_title_widget = centered_bar,
-                .title = "Sound Recorder",
+                .title = i18n::tr("Sound Recorder"),
                 .border_color = dark ? 0x26FFFFFFu : 0x20000000u,
                 .background_color = theme.background,
                 .titlebar_background_color = Colors::Transparent,
@@ -558,6 +589,8 @@ private:
 
     WidgetPtr buildRecordingsSidebar(const ThemeData& theme) {
         const bool dark = theme.is_dark;
+        const bool rtl  = i18n::is_rtl();
+        const TextDirection dir = i18n::text_direction();
         const Color island_bg = dark ? 0x56101520 : 0xBCFFFFFF;
         const Color island_bd = dark ? 0x1EFFFFFF : 0x1A000000;
 
@@ -579,7 +612,7 @@ private:
                     .child = row({
                         .align_items = Align::Center,
                         .gap = 8.0f,
-                        .children = {
+                        .children = maybeMirror({
                             container({
                                 .color = active ? theme.accent : Colors::Transparent,
                                 .border_radius = BorderRadius::circular(2.0f),
@@ -594,16 +627,16 @@ private:
                                             .color = theme.text,
                                             .font_size = 12.5f,
                                             .font_weight = active ? FontWeight::Bold : FontWeight::Medium,
-                                        }),
+                                        }, TextAlign::Start, dir),
                                         makeEllipsisText(sub, {
                                             .color = theme.disabled_text,
                                             .font_size = 10.5f,
-                                        }),
+                                        }, TextAlign::Start, dir),
                                     },
                                 }),
                             }),
                             gfx::miniWaveCanvas(r.waveform, active ? theme.accent : (dark ? 0x44FFFFFF : 0x33000000)),
-                        },
+                        }, rtl),
                     }),
                 }),
                 .on_tap = [this, path = r.path]() { selectRecording(path); },
@@ -611,14 +644,15 @@ private:
         }
 
         if (items.empty()) {
+            auto empty_txt = makeDirText(i18n::tr("No recordings yet.\nPress the red button to start."), {
+                .color = theme.disabled_text,
+                .font_size = 12.0f,
+            }, dir);
             items.push_back(container({
                 .align = Alignment::Center,
                 .width = StyleValue::percent(100.0f),
                 .padding = StyleInsets::symmetric(36.0f, 10.0f),
-                .child = text("No recordings yet.\nPress the red button to start.", {
-                    .color = theme.disabled_text,
-                    .font_size = 12.0f,
-                }),
+                .child = empty_txt,
             }));
         }
 
@@ -643,10 +677,10 @@ private:
                             .justify_content = Justify::SpaceBetween,
                             .align_items = Align::Center,
                             .width = StyleValue::percent(100.0f),
-                            .children = {
-                                text("RECORDINGS", {.color = theme.disabled_text, .font_size = 10.5f, .font_weight = FontWeight::Bold}),
+                            .children = maybeMirror({
+                                makeDirText(i18n::tr("RECORDINGS"), {.color = theme.disabled_text, .font_size = 10.5f, .font_weight = FontWeight::Bold}, dir),
                                 text(std::to_string(recordings_.size()), {.color = theme.disabled_text, .font_size = 10.5f, .font_weight = FontWeight::Bold}),
-                            },
+                            }, rtl),
                         }),
                         expanded({
                             .child = scrollView({
@@ -667,6 +701,8 @@ private:
 
     WidgetPtr buildStudioStage(const ThemeData& theme) {
         const bool dark   = theme.is_dark;
+        const bool rtl    = i18n::is_rtl();
+        const TextDirection dir = i18n::text_direction();
         const Color card_bg = dark ? 0x56101520 : 0xBEFFFFFF;
         const Color card_bd = dark ? 0x1EFFFFFF : 0x18000000;
 
@@ -687,17 +723,17 @@ private:
                 .border = Border(theme_colors::withAlpha(tc, 0.48f), 1.0f),
                 .width = StyleValue::percent(100.0f),
                 .padding = StyleInsets::symmetric(8.0f, 14.0f),
-                .child = makeEllipsisText(toast_msg_, {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Medium}),
+                .child = makeEllipsisText(toast_msg_, {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Medium}, TextAlign::Start, dir),
             }));
         }
 
         // 1. Studio Status & Big Monospace Timer Card
-        std::string badge_txt = "READY";
+        std::string badge_txt = i18n::tr("READY");
         Color badge_col = theme.disabled_text;
-        if (rec && !paused)      { badge_txt = "● RECORDING"; badge_col = 0xFFEF4444; }
-        else if (rec && paused)  { badge_txt = "❚❚ PAUSED";   badge_col = 0xFFF59E0B; }
-        else if (play)           { badge_txt = "▶ PLAYING";   badge_col = 0xFF10B981; }
-        else if (loaded)         { badge_txt = "❚❚ PAUSED";   badge_col = theme.accent; }
+        if (rec && !paused)      { badge_txt = i18n::tr("● RECORDING"); badge_col = 0xFFEF4444; }
+        else if (rec && paused)  { badge_txt = i18n::tr("❚❚ PAUSED");   badge_col = 0xFFF59E0B; }
+        else if (play)           { badge_txt = i18n::tr("▶ PLAYING");   badge_col = 0xFF10B981; }
+        else if (loaded)         { badge_txt = i18n::tr("❚❚ PAUSED");   badge_col = theme.accent; }
 
         std::string timer_str = "00:00.0";
         std::string sub_meta  = SoundEngine::presetLabel(preset_);
@@ -706,8 +742,11 @@ private:
         } else if (sel) {
             double pos = (loaded && engine_.playingPath() == sel->path) ? engine_.playbackPosition() : 0.0;
             timer_str = SoundEngine::formatDuration(pos, true) + " / " + SoundEngine::formatDuration(sel->duration_sec);
-            sub_meta  = std::to_string(sel->sample_rate / 1000) + " kHz • " +
-                        (sel->channels == 2 ? "Stereo" : "Mono") + " • " + sel->file_size_str;
+            sub_meta  = i18n::tr("{rate} kHz • {channels} • {size}", {
+                {"rate", std::to_string(sel->sample_rate / 1000)},
+                {"channels", sel->channels == 2 ? i18n::tr("Stereo") : i18n::tr("Mono")},
+                {"size", sel->file_size_str},
+            });
         }
 
         WidgetPtr title_area;
@@ -717,25 +756,25 @@ private:
                 title_area = row({
                     .align_items = Align::Center,
                     .gap = 8.0f,
-                    .children = {
+                    .children = maybeMirror({
                         container({
                             .color = dark ? 0x26000000 : 0x0E000000,
                             .border_radius = BorderRadius::circular(9.0f),
                             .border = Border(theme.accent, 1.0f),
                             .width = 240_px,
                             .padding = StyleInsets::symmetric(5.0f, 10.0f),
-                            .child = makeEllipsisText(rename_buf_ + (blink ? "|" : ""), {.color = theme.text, .font_size = 13.0f}),
+                            .child = makeEllipsisText(rename_buf_ + (blink ? "|" : ""), {.color = theme.text, .font_size = 13.0f}, TextAlign::Start, dir),
                         }),
                         gestureDetector({
                             .child = container({
                                 .color = theme.accent,
                                 .border_radius = BorderRadius::circular(8.0f),
                                 .padding = StyleInsets::symmetric(5.0f, 10.0f),
-                                .child = text("Save", {.color = 0xFFFFFFFF, .font_size = 11.5f, .font_weight = FontWeight::Bold}),
+                                .child = makeDirText(i18n::tr("Save"), {.color = 0xFFFFFFFF, .font_size = 11.5f, .font_weight = FontWeight::Bold}, dir),
                             }),
                             .on_tap = [this]() { commitRename(); },
                         }),
-                    },
+                    }, rtl),
                 });
             } else {
                 std::vector<WidgetPtr> title_row_kids = {
@@ -745,8 +784,8 @@ private:
                                 .color = theme.text,
                                 .font_size = 16.0f,
                                 .font_weight = FontWeight::Bold,
-                            }),
-                            "Click to Rename",
+                            }, TextAlign::Start, dir),
+                            i18n::tr("Click to Rename"),
                             transparentTooltipStyle(theme)),
                         .on_tap = [this, t = sel->title]() {
                             setState([this, t]() { renaming_ = true; rename_buf_ = t; });
@@ -759,7 +798,7 @@ private:
                             .color = 0xFFEF4444,
                             .border_radius = BorderRadius::circular(8.0f),
                             .padding = StyleInsets::symmetric(4.0f, 10.0f),
-                            .child = text("Confirm Delete", {.color = 0xFFFFFFFF, .font_size = 11.0f, .font_weight = FontWeight::Bold}),
+                            .child = makeDirText(i18n::tr("Confirm Delete"), {.color = 0xFFFFFFFF, .font_size = 11.0f, .font_weight = FontWeight::Bold}, dir),
                         }),
                         .on_tap = [this, p = sel->path]() { deleteSelected(p); },
                     }));
@@ -768,7 +807,7 @@ private:
                             .color = dark ? 0x18FFFFFF : 0x0E000000,
                             .border_radius = BorderRadius::circular(8.0f),
                             .padding = StyleInsets::symmetric(4.0f, 8.0f),
-                            .child = text("Cancel", {.color = theme.text, .font_size = 11.0f}),
+                            .child = makeDirText(i18n::tr("Cancel"), {.color = theme.text, .font_size = 11.0f}, dir),
                         }),
                         .on_tap = [this]() { setState([this]() { confirm_delete_ = false; }); },
                     }));
@@ -781,7 +820,7 @@ private:
                                 .padding = StyleInsets::symmetric(4.0f, 7.0f),
                                 .child = gfx::trashGlyph(0xFFEF4444, 13.0f),
                             }),
-                            "Delete Recording",
+                            i18n::tr("Delete Recording"),
                             transparentTooltipStyle(theme)),
                         .on_tap = [this]() { setState([this]() { confirm_delete_ = true; }); },
                     }));
@@ -789,15 +828,15 @@ private:
                 title_area = row({
                     .align_items = Align::Center,
                     .gap = 10.0f,
-                    .children = std::move(title_row_kids),
+                    .children = maybeMirror(std::move(title_row_kids), rtl),
                 });
             }
         } else {
-            title_area = text(rec ? "New Studio Recording" : "Ready to Record", {
+            title_area = makeDirText(rec ? i18n::tr("New Studio Recording") : i18n::tr("Ready to Record"), {
                 .color = theme.text,
                 .font_size = 16.0f,
                 .font_weight = FontWeight::Bold,
-            });
+            }, dir);
         }
 
         sections.push_back(container({
@@ -814,29 +853,29 @@ private:
                         .justify_content = Justify::SpaceBetween,
                         .align_items = Align::Center,
                         .width = StyleValue::percent(100.0f),
-                        .children = {
+                        .children = maybeMirror({
                             title_area,
                             container({
                                 .color = theme_colors::withAlpha(badge_col, dark ? 0.22f : 0.14f),
                                 .border_radius = BorderRadius::circular(10.0f),
                                 .padding = StyleInsets::symmetric(4.0f, 10.0f),
-                                .child = text(badge_txt, {.color = badge_col, .font_size = 10.5f, .font_weight = FontWeight::Bold}),
+                                .child = makeDirText(badge_txt, {.color = badge_col, .font_size = 10.5f, .font_weight = FontWeight::Bold}, dir),
                             }),
-                        },
+                        }, rtl),
                     }),
                     row({
                         .justify_content = Justify::SpaceBetween,
                         .align_items = Align::End,
                         .width = StyleValue::percent(100.0f),
-                        .children = {
+                        .children = maybeMirror({
                             text(timer_str, {
                                 .color = theme.text,
                                 .font_size = 38.0f,
                                 .font_weight = FontWeight::Bold,
                                 .font_family = "monospace",
                             }),
-                            text(sub_meta, {.color = theme.disabled_text, .font_size = 12.0f}),
-                        },
+                            makeDirText(sub_meta, {.color = theme.disabled_text, .font_size = 12.0f}, dir),
+                        }, rtl),
                     }),
                 },
             }),
@@ -931,7 +970,7 @@ private:
         }));
 
         // 4. Studio Transport Console
-        auto transportPill = [&](WidgetPtr content, const char* tip, std::function<void()> cb, bool accent_bg = false) -> WidgetPtr {
+        auto transportPill = [&](WidgetPtr content, std::string tip, std::function<void()> cb, bool accent_bg = false) -> WidgetPtr {
             WidgetPtr box = container({
                 .color = accent_bg ? theme_colors::withAlpha(theme.accent, dark ? 0.24f : 0.14f)
                                    : (dark ? 0x1AFFFFFF : 0x10000000),
@@ -944,7 +983,7 @@ private:
                 .child = std::move(content),
             });
             return gestureDetector({
-                .child = tooltip(std::move(box), tip, transparentTooltipStyle(theme)),
+                .child = tooltip(std::move(box), std::move(tip), transparentTooltipStyle(theme)),
                 .on_tap = std::move(cb),
             });
         };
@@ -952,7 +991,7 @@ private:
         WidgetPtr record_orb = gestureDetector({
             .child = tooltip(
                 gfx::morphRecordButtonCanvas(rec_morph_, smooth_energy_, paused, anim_time_, theme, 72.0f),
-                rec ? "Stop & Save Recording (Ctrl+R)" : "Start Recording (Ctrl+R)",
+                rec ? i18n::tr("Stop & Save Recording (Ctrl+R)") : i18n::tr("Start Recording (Ctrl+R)"),
                 transparentTooltipStyle(theme)),
             .on_tap = [this]() { toggleRecord(); },
         });
@@ -963,12 +1002,12 @@ private:
                 row({
                     .align_items = Align::Center,
                     .gap = 6.0f,
-                    .children = {
+                    .children = maybeMirror({
                         paused ? gfx::playGlyph(theme.text, 12.0f) : gfx::pauseGlyph(theme.text, 12.0f),
-                        text(paused ? "Resume" : "Pause", {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}),
-                    },
+                        makeDirText(paused ? i18n::tr("Resume") : i18n::tr("Pause"), {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}, dir),
+                    }, rtl),
                 }),
-                "Pause / Resume Capture (Space)",
+                i18n::tr("Pause / Resume Capture (Space)"),
                 [this]() { engine_.togglePauseRecording(); setState([] {}); },
                 paused));
             deck_controls.push_back(record_orb);
@@ -976,44 +1015,46 @@ private:
                 row({
                     .align_items = Align::Center,
                     .gap = 6.0f,
-                    .children = {
+                    .children = maybeMirror({
                         gfx::flagGlyph(0xFFF59E0B, 13.0f),
-                        text("Marker", {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}),
-                    },
+                        makeDirText(i18n::tr("Marker"), {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}, dir),
+                    }, rtl),
                 }),
-                "Drop Chapter Marker (M)",
+                i18n::tr("Drop Chapter Marker (M)"),
                 [this]() {
                     engine_.addMarker();
-                    showToast("Chapter marker dropped at " + SoundEngine::formatDuration(engine_.recordingElapsed(), true), false);
+                    showToast(i18n::tr("Chapter marker dropped at {time}", {
+                        {"time", SoundEngine::formatDuration(engine_.recordingElapsed(), true)},
+                    }), false);
                 }));
         } else {
             char sp_buf[16];
             std::snprintf(sp_buf, sizeof(sp_buf), "%.2g×", engine_.playbackSpeed());
 
             deck_controls.push_back(transportPill(
-                text("−5s", {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}),
-                "Rewind 5 Seconds",
+                makeDirText(i18n::tr("−5s"), {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}, dir),
+                i18n::tr("Rewind 5 Seconds"),
                 [this]() { engine_.skipSeconds(-5.0); }));
             deck_controls.push_back(transportPill(
                 row({
                     .align_items = Align::Center,
                     .gap = 6.0f,
-                    .children = {
+                    .children = maybeMirror({
                         play ? gfx::pauseGlyph(theme.accent, 13.0f) : gfx::playGlyph(theme.text, 13.0f),
-                        text(play ? "Pause" : "Play", {.color = play ? theme.accent : theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}),
-                    },
+                        makeDirText(play ? i18n::tr("Pause") : i18n::tr("Play"), {.color = play ? theme.accent : theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}, dir),
+                    }, rtl),
                 }),
-                "Play / Pause Selected Recording (Space)",
+                i18n::tr("Play / Pause Selected Recording (Space)"),
                 [this]() { togglePlayback(); },
                 play));
             deck_controls.push_back(record_orb);
             deck_controls.push_back(transportPill(
-                text("+5s", {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}),
-                "Forward 5 Seconds",
+                makeDirText(i18n::tr("+5s"), {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}, dir),
+                i18n::tr("Forward 5 Seconds"),
                 [this]() { engine_.skipSeconds(5.0); }));
             deck_controls.push_back(transportPill(
                 text(sp_buf, {.color = theme.text, .font_size = 12.0f, .font_weight = FontWeight::Bold}),
-                "Cycle Playback Speed",
+                i18n::tr("Cycle Playback Speed"),
                 [this]() { cycleSpeed(); }));
         }
 
@@ -1057,6 +1098,7 @@ private:
         s.noise_gate   = engine_.noiseGate();
         s.preset_mode  = static_cast<int>(preset_);
         s.theme_mode   = theme_mode_;
+        s.locale_tag   = i18n::current_tag();
         return s;
     }
 
@@ -1097,7 +1139,7 @@ private:
         if (engine_.isRecording()) {
             std::string saved = engine_.stopRecording();
             refreshLibrary(saved);
-            showToast("Recording saved to ~/Recordings", false);
+            showToast(i18n::tr("Recording saved to ~/Recordings"), false);
         } else {
             std::string err;
             if (!engine_.startRecording(preset_, err)) {
@@ -1115,7 +1157,7 @@ private:
         if (engine_.isRecording()) return;
         const RecordingItem* sel = selectedRecording();
         if (!sel) {
-            showToast("No recording selected to play.", true);
+            showToast(i18n::tr("No recording selected to play."), true);
             return;
         }
         if (engine_.isPlaybackLoaded() && engine_.playingPath() == sel->path) {
@@ -1150,9 +1192,9 @@ private:
             renaming_ = false;
             rename_buf_.clear();
             refreshLibrary(new_path);
-            showToast("Recording renamed.", false);
+            showToast(i18n::tr("Recording renamed."), false);
         } else {
-            showToast("Invalid name or file already exists.", true);
+            showToast(i18n::tr("Invalid name or file already exists."), true);
         }
     }
 
@@ -1161,9 +1203,9 @@ private:
         if (SoundEngine::deleteRecording(path)) {
             confirm_delete_ = false;
             refreshLibrary();
-            showToast("Recording deleted.", false);
+            showToast(i18n::tr("Recording deleted."), false);
         } else {
-            showToast("Could not delete recording.", true);
+            showToast(i18n::tr("Could not delete recording."), true);
         }
     }
 
@@ -1217,6 +1259,7 @@ private:
     double anim_time_   = 0.0;
     SlotId key_slot_    = 0;
     SlotId text_slot_   = 0;
+    SlotId locale_slot_ = 0;
     size_t frame_cb_    = 0;
     float  last_win_w_  = 1060.0f;
     float  blink_accum_ = 0.0f;

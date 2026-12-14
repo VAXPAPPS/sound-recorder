@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — English (US) Translation (en_US)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Sound Recorder"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Cycle Recording Quality"
+
+msgid "Gate On"
+msgstr "Gate On"
+
+msgid "Gate Off"
+msgstr "Gate Off"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Toggle Speech Noise Gate"
+
+msgid "Gain {value}"
+msgstr "Gain {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Open Recordings Folder (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "RECORDINGS"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "No recordings yet.\nPress the red button to start."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "READY"
+
+msgid "● RECORDING"
+msgstr "● RECORDING"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ PAUSED"
+
+msgid "▶ PLAYING"
+msgstr "▶ PLAYING"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "New Studio Recording"
+
+msgid "Ready to Record"
+msgstr "Ready to Record"
+
+msgid "Click to Rename"
+msgstr "Click to Rename"
+
+msgid "Save"
+msgstr "Save"
+
+msgid "Delete Recording"
+msgstr "Delete Recording"
+
+msgid "Confirm Delete"
+msgstr "Confirm Delete"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Start Recording (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Stop & Save Recording (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Resume"
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Pause / Resume Capture (Space)"
+
+msgid "Marker"
+msgstr "Marker"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Drop Chapter Marker (M)"
+
+msgid "−5s"
+msgstr "−5s"
+
+msgid "Rewind 5 Seconds"
+msgstr "Rewind 5 Seconds"
+
+msgid "Play"
+msgstr "Play"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Play / Pause Selected Recording (Space)"
+
+msgid "+5s"
+msgstr "+5s"
+
+msgid "Forward 5 Seconds"
+msgstr "Forward 5 Seconds"
+
+msgid "Cycle Playback Speed"
+msgstr "Cycle Playback Speed"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Chapter marker added at {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Chapter marker dropped at {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Recording saved to ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "No recording selected to play."
+
+msgid "Recording renamed."
+msgstr "Recording renamed."
+
+msgid "Invalid name or file already exists."
+msgstr "Invalid name or file already exists."
+
+msgid "Recording deleted."
+msgstr "Recording deleted."
+
+msgid "Could not delete recording."
+msgstr "Could not delete recording."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Microphone unavailable: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio error"
+
+msgid "Stop recording before playing back."
+msgstr "Stop recording before playing back."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Unsupported or corrupted WAV recording."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_File"
+
+msgid "Start / Stop _Recording"
+msgstr "Start / Stop _Recording"
+
+msgid "Open _Recordings Folder"
+msgstr "Open _Recordings Folder"
+
+msgid "_Quit"
+msgstr "_Quit"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Audio"
+
+msgid "Show _Library Sidebar"
+msgstr "Show _Library Sidebar"
+
+msgid "Speech _Noise Gate"
+msgstr "Speech _Noise Gate"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Quality: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Quality: 44.1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Quality: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Theme: System"
+
+msgid "Theme: Light"
+msgstr "Theme: Light"
+
+msgid "Theme: Dark"
+msgstr "Theme: Dark"
+
+msgid "Theme: Live"
+msgstr "Theme: Live"

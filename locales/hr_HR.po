@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Croatian Translation (hr_HR)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: hr_HR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Snimač zvuka"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Promijeni kvalitetu snimanja"
+
+msgid "Gate On"
+msgstr "Prag šuma uklj."
+
+msgid "Gate Off"
+msgstr "Prag šuma isklj."
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Uključi/isključi prag šuma govora"
+
+msgid "Gain {value}"
+msgstr "Pojačanje {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Otvori mapu snimki (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "SNIMKE"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Još nema snimki.\nPritisnite crveni gumb za početak."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "SPREMNO"
+
+msgid "● RECORDING"
+msgstr "● SNIMANJE"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ PAUZIRANO"
+
+msgid "▶ PLAYING"
+msgstr "▶ REPRODUKCIJA"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Nova studijska snimka"
+
+msgid "Ready to Record"
+msgstr "Spremno za snimanje"
+
+msgid "Click to Rename"
+msgstr "Kliknite za preimenovanje"
+
+msgid "Save"
+msgstr "Spremi"
+
+msgid "Delete Recording"
+msgstr "Izbriši snimku"
+
+msgid "Confirm Delete"
+msgstr "Potvrdi brisanje"
+
+msgid "Cancel"
+msgstr "Odustani"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Započni snimanje (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Zaustavi i spremi snimku (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Nastavi"
+
+msgid "Pause"
+msgstr "Pauziraj"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Pauziraj / Nastavi snimanje (Space)"
+
+msgid "Marker"
+msgstr "Oznaka"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Dodaj oznaku poglavlja (M)"
+
+msgid "−5s"
+msgstr "−5 s"
+
+msgid "Rewind 5 Seconds"
+msgstr "Premotaj unatrag 5 sekundi"
+
+msgid "Play"
+msgstr "Reproduciraj"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Reproduciraj / Pauziraj odabranu snimku (Space)"
+
+msgid "+5s"
+msgstr "+5 s"
+
+msgid "Forward 5 Seconds"
+msgstr "Premotaj unaprijed 5 sekundi"
+
+msgid "Cycle Playback Speed"
+msgstr "Promijeni brzinu reprodukcije"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Oznaka poglavlja dodana na {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Oznaka poglavlja postavljena na {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Snimka spremljena u ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Nije odabrana snimka za reprodukciju."
+
+msgid "Recording renamed."
+msgstr "Snimka je preimenovana."
+
+msgid "Invalid name or file already exists."
+msgstr "Neispravan naziv ili datoteka već postoji."
+
+msgid "Recording deleted."
+msgstr "Snimka je izbrisana."
+
+msgid "Could not delete recording."
+msgstr "Brisanje snimke nije uspjelo."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Mikrofon nije dostupan: {error}"
+
+msgid "PulseAudio error"
+msgstr "Pogreška PulseAudio sustava"
+
+msgid "Stop recording before playing back."
+msgstr "Zaustavite snimanje prije reprodukcije."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Nepodržana ili oštećena WAV snimka."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Datoteka"
+
+msgid "Start / Stop _Recording"
+msgstr "Započni / Zaustavi _snimanje"
+
+msgid "Open _Recordings Folder"
+msgstr "Otvori mapu _snimki"
+
+msgid "_Quit"
+msgstr "_Izlaz"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Zvuk"
+
+msgid "Show _Library Sidebar"
+msgstr "Prikaži bočnu traku _biblioteke"
+
+msgid "Speech _Noise Gate"
+msgstr "Prag _šuma govora"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Kvaliteta: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Kvaliteta: 44.1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Kvaliteta: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Tema: Sustav"
+
+msgid "Theme: Light"
+msgstr "Tema: Svijetla"
+
+msgid "Theme: Dark"
+msgstr "Tema: Tamna"
+
+msgid "Theme: Live"
+msgstr "Tema: Uživo"

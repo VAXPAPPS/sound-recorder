@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Traditional Chinese Translation (zh_TW)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "錄音機"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "切換錄音品質"
+
+msgid "Gate On"
+msgstr "雜訊閘已開啟"
+
+msgid "Gate Off"
+msgstr "雜訊閘已關閉"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "切換語音雜訊閘"
+
+msgid "Gain {value}"
+msgstr "增益 {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "開啟錄音資料夾 (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz 立體聲"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz 單聲道"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz 高解析度"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "錄音清單"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "尚無錄音。\n按下紅色按鈕即可開始。"
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "就緒"
+
+msgid "● RECORDING"
+msgstr "● 錄音中"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ 已暫停"
+
+msgid "▶ PLAYING"
+msgstr "▶ 播放中"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "立體聲"
+
+msgid "Mono"
+msgstr "單聲道"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "新錄音室錄製"
+
+msgid "Ready to Record"
+msgstr "準備錄音"
+
+msgid "Click to Rename"
+msgstr "點擊重新命名"
+
+msgid "Save"
+msgstr "儲存"
+
+msgid "Delete Recording"
+msgstr "刪除錄音"
+
+msgid "Confirm Delete"
+msgstr "確認刪除"
+
+msgid "Cancel"
+msgstr "取消"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "開始錄音 (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "停止並儲存錄音 (Ctrl+R)"
+
+msgid "Resume"
+msgstr "繼續"
+
+msgid "Pause"
+msgstr "暫停"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "暫停 / 繼續擷取 (Space)"
+
+msgid "Marker"
+msgstr "標記"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "加入章節標記 (M)"
+
+msgid "−5s"
+msgstr "−5秒"
+
+msgid "Rewind 5 Seconds"
+msgstr "倒轉 5 秒"
+
+msgid "Play"
+msgstr "播放"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "播放 / 暫停選取的錄音 (Space)"
+
+msgid "+5s"
+msgstr "+5秒"
+
+msgid "Forward 5 Seconds"
+msgstr "快轉 5 秒"
+
+msgid "Cycle Playback Speed"
+msgstr "切換播放速度"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "已在 {time} 加入章節標記"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "已在 {time} 放置章節標記"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "錄音已儲存至 ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "未選取要播放的錄音。"
+
+msgid "Recording renamed."
+msgstr "已重新命名錄音。"
+
+msgid "Invalid name or file already exists."
+msgstr "名稱無效或檔案已存在。"
+
+msgid "Recording deleted."
+msgstr "已刪除錄音。"
+
+msgid "Could not delete recording."
+msgstr "無法刪除錄音。"
+
+msgid "Microphone unavailable: {error}"
+msgstr "麥克風無法使用：{error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio 錯誤"
+
+msgid "Stop recording before playing back."
+msgstr "請先停止錄音再進行播放。"
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "不支援或已損毀的 WAV 錄音檔。"
+
+# Global Menu — File
+msgid "_File"
+msgstr "檔案(_F)"
+
+msgid "Start / Stop _Recording"
+msgstr "開始 / 停止錄音(_R)"
+
+msgid "Open _Recordings Folder"
+msgstr "開啟錄音資料夾(_R)"
+
+msgid "_Quit"
+msgstr "結束(_Q)"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "音訊(_A)"
+
+msgid "Show _Library Sidebar"
+msgstr "顯示媒體庫側邊欄(_L)"
+
+msgid "Speech _Noise Gate"
+msgstr "語音雜訊閘(_N)"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "品質：48 kHz 立體聲"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "品質：44.1 kHz 單聲道"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "品質：96 kHz 高解析度"
+
+msgid "Theme: System"
+msgstr "佈景主題：系統"
+
+msgid "Theme: Light"
+msgstr "佈景主題：淺色"
+
+msgid "Theme: Dark"
+msgstr "佈景主題：深色"
+
+msgid "Theme: Live"
+msgstr "佈景主題：動態"

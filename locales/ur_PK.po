@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Urdu Translation (ur_PK)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: ur_PK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "ساؤنڈ ریکارڈر"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "ریکارڈنگ کوالٹی تبدیل کریں"
+
+msgid "Gate On"
+msgstr "گیٹ آن"
+
+msgid "Gate Off"
+msgstr "گیٹ آف"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "اسپیچ نوائز گیٹ ٹوگل کریں"
+
+msgid "Gain {value}"
+msgstr "گین {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "ریکارڈنگز فولڈر کھولیں (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz سٹیریو"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz مونو"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz ہائی ریزولوشن"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "ریکارڈنگز"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "ابھی تک کوئی ریکارڈنگ نہیں ہے۔\nشروع کرنے کے لیے سرخ بٹن دبائیں۔"
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "تیار"
+
+msgid "● RECORDING"
+msgstr "● ریکارڈنگ جاری ہے"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ موقوف"
+
+msgid "▶ PLAYING"
+msgstr "▶ چل رہا ہے"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "سٹیریو"
+
+msgid "Mono"
+msgstr "مونو"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "نئی اسٹوڈیو ریکارڈنگ"
+
+msgid "Ready to Record"
+msgstr "ریکارڈنگ کے لیے تیار"
+
+msgid "Click to Rename"
+msgstr "نام تبدیل کرنے کے لیے کلک کریں"
+
+msgid "Save"
+msgstr "محفوظ کریں"
+
+msgid "Delete Recording"
+msgstr "ریکارڈنگ حذف کریں"
+
+msgid "Confirm Delete"
+msgstr "حذف کرنے کی تصدیق کریں"
+
+msgid "Cancel"
+msgstr "منسوخ کریں"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "ریکارڈنگ شروع کریں (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "ریکارڈنگ روکیں اور محفوظ کریں (Ctrl+R)"
+
+msgid "Resume"
+msgstr "دوبارہ شروع کریں"
+
+msgid "Pause"
+msgstr "توقف کریں"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "ریکارڈنگ موقوف / دوبارہ شروع کریں (Space)"
+
+msgid "Marker"
+msgstr "مارکر"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "چیپٹر مارکر شامل کریں (M)"
+
+msgid "−5s"
+msgstr "−5s"
+
+msgid "Rewind 5 Seconds"
+msgstr "5 سیکنڈ پیچھے کریں"
+
+msgid "Play"
+msgstr "چلائیں"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "منتخب ریکارڈنگ چلائیں / روکیں (Space)"
+
+msgid "+5s"
+msgstr "+5s"
+
+msgid "Forward 5 Seconds"
+msgstr "5 سیکنڈ آگے کریں"
+
+msgid "Cycle Playback Speed"
+msgstr "پلے بیک کی رفتار تبدیل کریں"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "{time} پر چیپٹر مارکر شامل کیا گیا"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "{time} پر چیپٹر مارکر لگایا گیا"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "ریکارڈنگ ~/Recordings میں محفوظ ہو گئی"
+
+msgid "No recording selected to play."
+msgstr "چلانے کے لیے کوئی ریکارڈنگ منتخب نہیں کی گئی۔"
+
+msgid "Recording renamed."
+msgstr "ریکارڈنگ کا نام تبدیل کر دیا گیا۔"
+
+msgid "Invalid name or file already exists."
+msgstr "غلط نام یا فائل پہلے سے موجود ہے۔"
+
+msgid "Recording deleted."
+msgstr "ریکارڈنگ حذف کر دی گئی۔"
+
+msgid "Could not delete recording."
+msgstr "ریکارڈنگ حذف نہیں کی جا سکی۔"
+
+msgid "Microphone unavailable: {error}"
+msgstr "مائیکروفون دستیاب نہیں: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio خرابی"
+
+msgid "Stop recording before playing back."
+msgstr "چلانے سے پہلے ریکارڈنگ روکیں۔"
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "غیر تعاون یافتہ یا خراب WAV ریکارڈنگ۔"
+
+# Global Menu — File
+msgid "_File"
+msgstr "فائل"
+
+msgid "Start / Stop _Recording"
+msgstr "ریکارڈنگ شروع / بند کریں"
+
+msgid "Open _Recordings Folder"
+msgstr "ریکارڈنگز فولڈر کھولیں"
+
+msgid "_Quit"
+msgstr "بند کریں"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "آڈیو"
+
+msgid "Show _Library Sidebar"
+msgstr "لائبریری سائیڈبار دکھائیں"
+
+msgid "Speech _Noise Gate"
+msgstr "اسپیچ نوائز گیٹ"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "کوالٹی: 48 kHz سٹیریو"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "کوالٹی: 44.1 kHz مونو"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "کوالٹی: 96 kHz ہائی ریزولوشن"
+
+msgid "Theme: System"
+msgstr "تھیم: سسٹم"
+
+msgid "Theme: Light"
+msgstr "تھیم: ہلکا"
+
+msgid "Theme: Dark"
+msgstr "تھیم: گہرا"
+
+msgid "Theme: Live"
+msgstr "تھیم: لائیو"

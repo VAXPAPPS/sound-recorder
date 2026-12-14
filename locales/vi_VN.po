@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Vietnamese Translation (vi_VN)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Máy Ghi Âm"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Chuyển đổi chất lượng ghi âm"
+
+msgid "Gate On"
+msgstr "Bật Gate"
+
+msgid "Gate Off"
+msgstr "Tắt Gate"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Bật/tắt Speech Noise Gate"
+
+msgid "Gain {value}"
+msgstr "Gain {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Mở thư mục bản ghi (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "BẢN GHI"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Chưa có bản ghi nào.\nNhấn nút màu đỏ để bắt đầu."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "SẴN SÀNG"
+
+msgid "● RECORDING"
+msgstr "● ĐANG GHI ÂM"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ ĐÃ TẠM DỪNG"
+
+msgid "▶ PLAYING"
+msgstr "▶ ĐANG PHÁT"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Bản ghi Studio mới"
+
+msgid "Ready to Record"
+msgstr "Sẵn sàng ghi âm"
+
+msgid "Click to Rename"
+msgstr "Nhấp để đổi tên"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Delete Recording"
+msgstr "Xóa bản ghi"
+
+msgid "Confirm Delete"
+msgstr "Xác nhận xóa"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Bắt đầu ghi âm (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Dừng & Lưu bản ghi (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Tiếp tục"
+
+msgid "Pause"
+msgstr "Tạm dừng"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Tạm dừng / Tiếp tục thu âm (Space)"
+
+msgid "Marker"
+msgstr "Đánh dấu"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Đặt dấu chương (M)"
+
+msgid "−5s"
+msgstr "−5 giây"
+
+msgid "Rewind 5 Seconds"
+msgstr "Tua lại 5 giây"
+
+msgid "Play"
+msgstr "Phát"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Phát / Tạm dừng bản ghi đã chọn (Space)"
+
+msgid "+5s"
+msgstr "+5 giây"
+
+msgid "Forward 5 Seconds"
+msgstr "Tua tới 5 giây"
+
+msgid "Cycle Playback Speed"
+msgstr "Chuyển đổi tốc độ phát"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Đã thêm dấu chương tại {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Đã đặt dấu chương tại {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Đã lưu bản ghi vào ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Chưa chọn bản ghi nào để phát."
+
+msgid "Recording renamed."
+msgstr "Đã đổi tên bản ghi."
+
+msgid "Invalid name or file already exists."
+msgstr "Tên không hợp lệ hoặc tệp đã tồn tại."
+
+msgid "Recording deleted."
+msgstr "Đã xóa bản ghi."
+
+msgid "Could not delete recording."
+msgstr "Không thể xóa bản ghi."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Micrô không khả dụng: {error}"
+
+msgid "PulseAudio error"
+msgstr "Lỗi PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "Dừng ghi âm trước khi phát lại."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Bản ghi WAV không được hỗ trợ hoặc bị hỏng."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Tệp"
+
+msgid "Start / Stop _Recording"
+msgstr "Bắt đầu / Dừng _Ghi âm"
+
+msgid "Open _Recordings Folder"
+msgstr "Mở thư mục _Bản ghi"
+
+msgid "_Quit"
+msgstr "_Thoát"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Âm thanh"
+
+msgid "Show _Library Sidebar"
+msgstr "Hiện thanh bên _Thư viện"
+
+msgid "Speech _Noise Gate"
+msgstr "Speech _Noise Gate"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Chất lượng: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Chất lượng: 44.1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Chất lượng: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Giao diện: Hệ thống"
+
+msgid "Theme: Light"
+msgstr "Giao diện: Sáng"
+
+msgid "Theme: Dark"
+msgstr "Giao diện: Tối"
+
+msgid "Theme: Live"
+msgstr "Giao diện: Live"

@@ -1,0 +1,218 @@
+# VAXP Sound Recorder — Azerbaijani Translation (az_AZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: az_AZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Səs Yazıcısı"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Yazma Keyfiyyətini Dəyiş"
+
+msgid "Gate On"
+msgstr "Səs-Küy Qapısı Açıq"
+
+msgid "Gate Off"
+msgstr "Səs-Küy Qapısı Bağlı"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Nitq Səs-Küy Qapısını Aç/Bağla"
+
+msgid "Gain {value}"
+msgstr "Gücləndirmə {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Yazılar Qovluğunu Aç (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Yüksək Keyfiyyət"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "YAZILAR"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Hələ səs yazısı yoxdur.\nBaşlamaq üçün qırmızı düyməni basın."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "HAZIR"
+
+msgid "● RECORDING"
+msgstr "● YAZILIR"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ PAUZA"
+
+msgid "▶ PLAYING"
+msgstr "▶ OXUDULUR"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Yeni Studiya Yazısı"
+
+msgid "Ready to Record"
+msgstr "Yazmağa Hazır"
+
+msgid "Click to Rename"
+msgstr "Adını Dəyişmək Üçün Klikləyin"
+
+msgid "Save"
+msgstr "Yadda saxla"
+
+msgid "Delete Recording"
+msgstr "Yazını Sil"
+
+msgid "Confirm Delete"
+msgstr "Silməni Təsdiqlə"
+
+msgid "Cancel"
+msgstr "Ləğv et"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Yazmağa Başla (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Yazmanı Dayandır və Yadda Saxla (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Davam et"
+
+msgid "Pause"
+msgstr "Pauza"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Yazmanı Pauzaya Qoy / Davam Etdir (Space)"
+
+msgid "Marker"
+msgstr "İşarə"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Fəsil İşarəsi Əlavə Et (M)"
+
+msgid "−5s"
+msgstr "−5 san"
+
+msgid "Rewind 5 Seconds"
+msgstr "5 Saniyə Geri"
+
+msgid "Play"
+msgstr "Oxut"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Seçilmiş Yazını Oxut / Pauzaya Qoy (Space)"
+
+msgid "+5s"
+msgstr "+5 san"
+
+msgid "Forward 5 Seconds"
+msgstr "5 Saniyə İrəli"
+
+msgid "Cycle Playback Speed"
+msgstr "Oxutma Sürətini Dəyiş"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "{time} mövqeyində fəsil işarəsi əlavə edildi"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "{time} mövqeyində fəsil işarəsi qoyuldu"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Yazı ~/Recordings qovluğunda yadda saxlanıldı"
+
+msgid "No recording selected to play."
+msgstr "Oxutmaq üçün yazı seçilməyib."
+
+msgid "Recording renamed."
+msgstr "Yazının adı dəyişdirildi."
+
+msgid "Invalid name or file already exists."
+msgstr "Yanlış ad və ya fayl artıq mövcuddur."
+
+msgid "Recording deleted."
+msgstr "Yazı silindi."
+
+msgid "Could not delete recording."
+msgstr "Yazını silmək mümkün olmadı."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Mikrofon əlçatan deyil: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio xətası"
+
+msgid "Stop recording before playing back."
+msgstr "Oxutmazdan əvvəl yazmanı dayandırın."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Dəstəklənməyən və ya zədələnmiş WAV yazısı."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Fayl"
+
+msgid "Start / Stop _Recording"
+msgstr "_Yazmanı Başlat / Dayandır"
+
+msgid "Open _Recordings Folder"
+msgstr "Yazılar _Qovluğunu Aç"
+
+msgid "_Quit"
+msgstr "_Çıxış"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Səs"
+
+msgid "Show _Library Sidebar"
+msgstr "_Kitabxana Yan Panelini Göstər"
+
+msgid "Speech _Noise Gate"
+msgstr "Nitq _Səs-Küy Qapısı"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Keyfiyyət: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Keyfiyyət: 44.1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Keyfiyyət: 96 kHz Yüksək Keyfiyyət"
+
+msgid "Theme: System"
+msgstr "Mövzu: Sistem"
+
+msgid "Theme: Light"
+msgstr "Mövzu: Açıq"
+
+msgid "Theme: Dark"
+msgstr "Mövzu: Tünd"
+
+msgid "Theme: Live"
+msgstr "Mövzu: Canlı"
+

@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Thai Translation (th_TH)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: th_TH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "เครื่องบันทึกเสียง"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "สลับคุณภาพการบันทึก"
+
+msgid "Gate On"
+msgstr "เปิด Gate"
+
+msgid "Gate Off"
+msgstr "ปิด Gate"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "สลับ Speech Noise Gate"
+
+msgid "Gain {value}"
+msgstr "เกน {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "เปิดโฟลเดอร์ไฟล์บันทึก (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz สเตอริโอ"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz โมโน"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "ไฟล์บันทึก"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "ยังไม่มีไฟล์บันทึก\nกดปุ่มสีแดงเพื่อเริ่มต้น"
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "พร้อม"
+
+msgid "● RECORDING"
+msgstr "● กำลังบันทึก"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ หยุดชั่วคราว"
+
+msgid "▶ PLAYING"
+msgstr "▶ กำลังเล่น"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "สเตอริโอ"
+
+msgid "Mono"
+msgstr "โมโน"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "การบันทึกสตูดิโอใหม่"
+
+msgid "Ready to Record"
+msgstr "พร้อมบันทึก"
+
+msgid "Click to Rename"
+msgstr "คลิกเพื่อเปลี่ยนชื่อ"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "Delete Recording"
+msgstr "ลบไฟล์บันทึก"
+
+msgid "Confirm Delete"
+msgstr "ยืนยันการลบ"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "เริ่มบันทึก (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "หยุดและบันทึกไฟล์ (Ctrl+R)"
+
+msgid "Resume"
+msgstr "บันทึกต่อ"
+
+msgid "Pause"
+msgstr "หยุดชั่วคราว"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "หยุดชั่วคราว / บันทึกต่อ (Space)"
+
+msgid "Marker"
+msgstr "มาร์กเกอร์"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "วางมาร์กเกอร์บท (M)"
+
+msgid "−5s"
+msgstr "−5 วิ"
+
+msgid "Rewind 5 Seconds"
+msgstr "ย้อนกลับ 5 วินาที"
+
+msgid "Play"
+msgstr "เล่น"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "เล่น / หยุดไฟล์บันทึกที่เลือกชั่วคราว (Space)"
+
+msgid "+5s"
+msgstr "+5 วิ"
+
+msgid "Forward 5 Seconds"
+msgstr "เดินหน้า 5 วินาที"
+
+msgid "Cycle Playback Speed"
+msgstr "สลับความเร็วในการเล่น"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "เพิ่มมาร์กเกอร์บทที่ {time} แล้ว"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "วางมาร์กเกอร์บทที่ {time} แล้ว"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "บันทึกไฟล์ไปยัง ~/Recordings แล้ว"
+
+msgid "No recording selected to play."
+msgstr "ไม่ได้เลือกไฟล์บันทึกที่จะเล่น"
+
+msgid "Recording renamed."
+msgstr "เปลี่ยนชื่อไฟล์บันทึกแล้ว"
+
+msgid "Invalid name or file already exists."
+msgstr "ชื่อไม่ถูกต้องหรือมีไฟล์นี้อยู่แล้ว"
+
+msgid "Recording deleted."
+msgstr "ลบไฟล์บันทึกแล้ว"
+
+msgid "Could not delete recording."
+msgstr "ไม่สามารถลบไฟล์บันทึกได้"
+
+msgid "Microphone unavailable: {error}"
+msgstr "ไมโครโฟนไม่พร้อมใช้งาน: {error}"
+
+msgid "PulseAudio error"
+msgstr "ข้อผิดพลาดของ PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "หยุดการบันทึกก่อนเล่นเสียง"
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "ไฟล์บันทึก WAV ไม่รองรับหรือเสียหาย"
+
+# Global Menu — File
+msgid "_File"
+msgstr "ไฟล์"
+
+msgid "Start / Stop _Recording"
+msgstr "เริ่ม / หยุดการบันทึก"
+
+msgid "Open _Recordings Folder"
+msgstr "เปิดโฟลเดอร์ไฟล์บันทึก"
+
+msgid "_Quit"
+msgstr "ออก"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "เสียง"
+
+msgid "Show _Library Sidebar"
+msgstr "แสดงแถบข้างคลังไฟล์"
+
+msgid "Speech _Noise Gate"
+msgstr "Speech Noise Gate"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "คุณภาพ: 48 kHz สเตอริโอ"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "คุณภาพ: 44.1 kHz โมโน"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "คุณภาพ: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "ธีม: ระบบ"
+
+msgid "Theme: Light"
+msgstr "ธีม: สว่าง"
+
+msgid "Theme: Dark"
+msgstr "ธีม: มืด"
+
+msgid "Theme: Live"
+msgstr "ธีม: สด"

@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Filipino Translation (fil_PH)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: fil_PH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Tagapagrekord ng Tunog"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Palitan ang Kalidad ng Pagrekord"
+
+msgid "Gate On"
+msgstr "Naka-on ang Gate"
+
+msgid "Gate Off"
+msgstr "Naka-off ang Gate"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "I-toggle ang Speech Noise Gate"
+
+msgid "Gain {value}"
+msgstr "Gain {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Buksan ang Folder ng mga Rekording (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "MGA REKORDING"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Wala pang mga rekording.\nPindutin ang pulang button upang magsimula."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "HANDA"
+
+msgid "● RECORDING"
+msgstr "● NAGRE-REKORD"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ NAKA-PAUSE"
+
+msgid "▶ PLAYING"
+msgstr "▶ NAGPE-PLAY"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Bagong Rekording sa Studio"
+
+msgid "Ready to Record"
+msgstr "Handa nang Magrekord"
+
+msgid "Click to Rename"
+msgstr "I-click upang Palitan ang Pangalan"
+
+msgid "Save"
+msgstr "I-save"
+
+msgid "Delete Recording"
+msgstr "Tanggalin ang Rekording"
+
+msgid "Confirm Delete"
+msgstr "Kumpirmahin ang Pagtanggal"
+
+msgid "Cancel"
+msgstr "Kanselahin"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Simulan ang Pagrekord (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Ihinto at I-save ang Rekording (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Ipagpatuloy"
+
+msgid "Pause"
+msgstr "I-pause"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "I-pause / Ipagpatuloy ang Pagrekord (Space)"
+
+msgid "Marker"
+msgstr "Pananda"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Maglagay ng Pananda ng Kabanata (M)"
+
+msgid "−5s"
+msgstr "−5s"
+
+msgid "Rewind 5 Seconds"
+msgstr "I-rewind nang 5 Segundo"
+
+msgid "Play"
+msgstr "I-play"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "I-play / I-pause ang Napiling Rekording (Space)"
+
+msgid "+5s"
+msgstr "+5s"
+
+msgid "Forward 5 Seconds"
+msgstr "I-forward nang 5 Segundo"
+
+msgid "Cycle Playback Speed"
+msgstr "Palitan ang Bilis ng Pag-play"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Idinagdag ang pananda ng kabanata sa {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Inilagay ang pananda ng kabanata sa {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Nai-save ang rekording sa ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Walang napiling rekording na ipe-play."
+
+msgid "Recording renamed."
+msgstr "Napalitan ang pangalan ng rekording."
+
+msgid "Invalid name or file already exists."
+msgstr "Hindi wastong pangalan o umiiral na ang file."
+
+msgid "Recording deleted."
+msgstr "Natanggal ang rekording."
+
+msgid "Could not delete recording."
+msgstr "Hindi matanggal ang rekording."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Hindi magamit ang mikropono: {error}"
+
+msgid "PulseAudio error"
+msgstr "Error sa PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "Ihinto muna ang pagrekord bago mag-play."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Hindi suportado o sira ang WAV rekording."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_File"
+
+msgid "Start / Stop _Recording"
+msgstr "Simulan / Ihinto ang _Pagrekord"
+
+msgid "Open _Recordings Folder"
+msgstr "Buksan ang Folder ng mga _Rekording"
+
+msgid "_Quit"
+msgstr "_Isara"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Audio"
+
+msgid "Show _Library Sidebar"
+msgstr "Ipakita ang Sidebar ng _Library"
+
+msgid "Speech _Noise Gate"
+msgstr "Speech _Noise Gate"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Kalidad: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Kalidad: 44.1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Kalidad: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Maliwanag"
+
+msgid "Theme: Dark"
+msgstr "Tema: Madilim"
+
+msgid "Theme: Live"
+msgstr "Tema: Live"

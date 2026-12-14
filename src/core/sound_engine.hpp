@@ -91,7 +91,7 @@ public:
     [[nodiscard]] static bool deleteRecording(const std::string& path);
     static void openRecordingsFolder();
     [[nodiscard]] static std::string formatDuration(double sec, bool show_tenths = false);
-    [[nodiscard]] static const char* presetLabel(QualityPreset p) noexcept;
+    [[nodiscard]] static std::string presetLabel(QualityPreset p);
 
 private:
     void recordLoop(QualityPreset preset, std::string file_path);

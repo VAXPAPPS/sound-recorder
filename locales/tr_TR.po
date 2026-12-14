@@ -1,0 +1,218 @@
+# VAXP Sound Recorder — Turkish Translation (tr_TR)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Ses Kaydedici"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Kayıt Kalitesini Değiştir"
+
+msgid "Gate On"
+msgstr "Gürültü Kapısı Açık"
+
+msgid "Gate Off"
+msgstr "Gürültü Kapısı Kapalı"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Konuşma Gürültü Kapısını Aç/Kapat"
+
+msgid "Gain {value}"
+msgstr "Kazanç {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Kayıtlar Klasörünü Aç (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Yüksek Çözünürlüklü"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "KAYITLAR"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Henüz kayıt yok.\nBaşlamak için kırmızı düğmeye basın."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "HAZIR"
+
+msgid "● RECORDING"
+msgstr "● KAYDEDİLİYOR"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ DURAKLATILDI"
+
+msgid "▶ PLAYING"
+msgstr "▶ OYNATILIYOR"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Yeni Stüdyo Kaydı"
+
+msgid "Ready to Record"
+msgstr "Kayda Hazır"
+
+msgid "Click to Rename"
+msgstr "Yeniden Adlandırmak İçin Tıklayın"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Delete Recording"
+msgstr "Kaydı Sil"
+
+msgid "Confirm Delete"
+msgstr "Silmeyi Onayla"
+
+msgid "Cancel"
+msgstr "İptal"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Kaydı Başlat (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Kaydı Durdur ve Kaydet (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Sürdür"
+
+msgid "Pause"
+msgstr "Duraklat"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Kaydı Duraklat / Sürdür (Space)"
+
+msgid "Marker"
+msgstr "İşaretçi"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Bölüm İşaretçisi Ekle (M)"
+
+msgid "−5s"
+msgstr "−5 sn"
+
+msgid "Rewind 5 Seconds"
+msgstr "5 Saniye Geri Sar"
+
+msgid "Play"
+msgstr "Oynat"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Seçili Kaydı Oynat / Duraklat (Space)"
+
+msgid "+5s"
+msgstr "+5 sn"
+
+msgid "Forward 5 Seconds"
+msgstr "5 Saniye İleri Sar"
+
+msgid "Cycle Playback Speed"
+msgstr "Oynatma Hızını Değiştir"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "{time} konumuna bölüm işaretçisi eklendi"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "{time} konumuna bölüm işaretçisi bırakıldı"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Kayıt ~/Recordings klasörüne kaydedildi"
+
+msgid "No recording selected to play."
+msgstr "Oynatılacak kayıt seçilmedi."
+
+msgid "Recording renamed."
+msgstr "Kayıt yeniden adlandırıldı."
+
+msgid "Invalid name or file already exists."
+msgstr "Geçersiz ad veya dosya zaten mevcut."
+
+msgid "Recording deleted."
+msgstr "Kayıt silindi."
+
+msgid "Could not delete recording."
+msgstr "Kayıt silinemedi."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Mikrofon kullanılamıyor: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio hatası"
+
+msgid "Stop recording before playing back."
+msgstr "Oynatmadan önce kaydı durdurun."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Desteklenmeyen veya bozuk WAV kaydı."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Dosya"
+
+msgid "Start / Stop _Recording"
+msgstr "_Kaydı Başlat / Durdur"
+
+msgid "Open _Recordings Folder"
+msgstr "Kayıtlar _Klasörünü Aç"
+
+msgid "_Quit"
+msgstr "_Çıkış"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Ses"
+
+msgid "Show _Library Sidebar"
+msgstr "_Kitaplık Kenar Çubuğunu Göster"
+
+msgid "Speech _Noise Gate"
+msgstr "Konuşma _Gürültü Kapısı"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Kalite: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Kalite: 44.1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Kalite: 96 kHz Yüksek Çözünürlüklü"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Açık"
+
+msgid "Theme: Dark"
+msgstr "Tema: Koyu"
+
+msgid "Theme: Live"
+msgstr "Tema: Canlı"
+

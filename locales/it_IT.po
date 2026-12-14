@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Italian Translation (it_IT)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Registratore audio"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Cambia qualità di registrazione"
+
+msgid "Gate On"
+msgstr "Gate attivo"
+
+msgid "Gate Off"
+msgstr "Gate disattivo"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Attiva/disattiva noise gate vocale"
+
+msgid "Gain {value}"
+msgstr "Guadagno {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Apri cartella registrazioni (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44,1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Alta Risoluzione"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "REGISTRAZIONI"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Nessuna registrazione.\nPremi il pulsante rosso per iniziare."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "PRONTO"
+
+msgid "● RECORDING"
+msgstr "● REGISTRAZIONE"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ IN PAUSA"
+
+msgid "▶ PLAYING"
+msgstr "▶ IN RIPRODUZIONE"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Nuova registrazione in studio"
+
+msgid "Ready to Record"
+msgstr "Pronto per registrare"
+
+msgid "Click to Rename"
+msgstr "Fai clic per rinominare"
+
+msgid "Save"
+msgstr "Salva"
+
+msgid "Delete Recording"
+msgstr "Elimina registrazione"
+
+msgid "Confirm Delete"
+msgstr "Conferma eliminazione"
+
+msgid "Cancel"
+msgstr "Annulla"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Avvia registrazione (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Ferma e salva registrazione (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Riprendi"
+
+msgid "Pause"
+msgstr "Pausa"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Metti in pausa / riprendi acquisizione (Spazio)"
+
+msgid "Marker"
+msgstr "Marcatore"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Inserisci marcatore di capitolo (M)"
+
+msgid "−5s"
+msgstr "−5 s"
+
+msgid "Rewind 5 Seconds"
+msgstr "Riavvolgi di 5 secondi"
+
+msgid "Play"
+msgstr "Riproduci"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Riproduci / metti in pausa registrazione selezionata (Spazio)"
+
+msgid "+5s"
+msgstr "+5 s"
+
+msgid "Forward 5 Seconds"
+msgstr "Avanza di 5 secondi"
+
+msgid "Cycle Playback Speed"
+msgstr "Cambia velocità di riproduzione"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Marcatore di capitolo aggiunto a {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Marcatore di capitolo inserito a {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Registrazione salvata in ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Nessuna registrazione selezionata da riprodurre."
+
+msgid "Recording renamed."
+msgstr "Registrazione rinominata."
+
+msgid "Invalid name or file already exists."
+msgstr "Nome non valido o file già esistente."
+
+msgid "Recording deleted."
+msgstr "Registrazione eliminata."
+
+msgid "Could not delete recording."
+msgstr "Impossibile eliminare la registrazione."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Microfono non disponibile: {error}"
+
+msgid "PulseAudio error"
+msgstr "Errore PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "Ferma la registrazione prima di riprodurre."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Registrazione WAV non supportata o danneggiata."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_File"
+
+msgid "Start / Stop _Recording"
+msgstr "Avvia / ferma _registrazione"
+
+msgid "Open _Recordings Folder"
+msgstr "Apri cartella _registrazioni"
+
+msgid "_Quit"
+msgstr "_Esci"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Audio"
+
+msgid "Show _Library Sidebar"
+msgstr "Mostra barra laterale _libreria"
+
+msgid "Speech _Noise Gate"
+msgstr "_Noise gate vocale"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Qualità: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Qualità: 44,1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Qualità: 96 kHz Alta Risoluzione"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Chiaro"
+
+msgid "Theme: Dark"
+msgstr "Tema: Scuro"
+
+msgid "Theme: Live"
+msgstr "Tema: Dinamico"

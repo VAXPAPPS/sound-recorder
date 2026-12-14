@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Romanian Translation (ro_RO)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Înregistrator audio"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Schimbă calitatea înregistrării"
+
+msgid "Gate On"
+msgstr "Poartă activă"
+
+msgid "Gate Off"
+msgstr "Poartă inactivă"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Comută poarta de zgomot pentru voce"
+
+msgid "Gain {value}"
+msgstr "Câștig {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Deschide dosarul cu înregistrări (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "ÎNREGISTRĂRI"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Nicio înregistrare încă.\nApăsați butonul roșu pentru a începe."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "PREGĂTIT"
+
+msgid "● RECORDING"
+msgstr "● ÎNREGISTRARE"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ ÎN PAUZĂ"
+
+msgid "▶ PLAYING"
+msgstr "▶ REDARE"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Înregistrare de studio nouă"
+
+msgid "Ready to Record"
+msgstr "Pregătit pentru înregistrare"
+
+msgid "Click to Rename"
+msgstr "Clic pentru redenumire"
+
+msgid "Save"
+msgstr "Salvează"
+
+msgid "Delete Recording"
+msgstr "Șterge înregistrarea"
+
+msgid "Confirm Delete"
+msgstr "Confirmă ștergerea"
+
+msgid "Cancel"
+msgstr "Anulează"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Începe înregistrarea (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Oprește și salvează înregistrarea (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Reia"
+
+msgid "Pause"
+msgstr "Pauză"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Pauză / Reluare captură (Space)"
+
+msgid "Marker"
+msgstr "Marcaj"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Adaugă marcaj de capitol (M)"
+
+msgid "−5s"
+msgstr "−5 s"
+
+msgid "Rewind 5 Seconds"
+msgstr "Derulează înapoi 5 secunde"
+
+msgid "Play"
+msgstr "Redă"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Redă / Pune în pauză înregistrarea selectată (Space)"
+
+msgid "+5s"
+msgstr "+5 s"
+
+msgid "Forward 5 Seconds"
+msgstr "Derulează înainte 5 secunde"
+
+msgid "Cycle Playback Speed"
+msgstr "Schimbă viteza de redare"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Marcaj de capitol adăugat la {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Marcaj de capitol plasat la {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Înregistrare salvată în ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Nicio înregistrare selectată pentru redare."
+
+msgid "Recording renamed."
+msgstr "Înregistrare redenumită."
+
+msgid "Invalid name or file already exists."
+msgstr "Nume nevalid sau fișierul există deja."
+
+msgid "Recording deleted."
+msgstr "Înregistrare ștearsă."
+
+msgid "Could not delete recording."
+msgstr "Nu s-a putut șterge înregistrarea."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Microfon indisponibil: {error}"
+
+msgid "PulseAudio error"
+msgstr "Eroare PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "Opriți înregistrarea înainte de redare."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Înregistrare WAV neacceptată sau coruptă."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Fișier"
+
+msgid "Start / Stop _Recording"
+msgstr "Începe / Oprește în_registrarea"
+
+msgid "Open _Recordings Folder"
+msgstr "Deschide dosarul cu în_registrări"
+
+msgid "_Quit"
+msgstr "_Ieșire"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Audio"
+
+msgid "Show _Library Sidebar"
+msgstr "Afișează bara laterală a _bibliotecii"
+
+msgid "Speech _Noise Gate"
+msgstr "Poartă de _zgomot pentru voce"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Calitate: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Calitate: 44.1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Calitate: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Temă: Sistem"
+
+msgid "Theme: Light"
+msgstr "Temă: Luminoasă"
+
+msgid "Theme: Dark"
+msgstr "Temă: Întunecată"
+
+msgid "Theme: Live"
+msgstr "Temă: Live"

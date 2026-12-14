@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Greek Translation (el_GR)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Εγγραφέας ήχου"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Εναλλαγή ποιότητας εγγραφής"
+
+msgid "Gate On"
+msgstr "Πύλη ενεργή"
+
+msgid "Gate Off"
+msgstr "Πύλη ανενεργή"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Εναλλαγή πύλης θορύβου ομιλίας"
+
+msgid "Gain {value}"
+msgstr "Απολαβή {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Άνοιγμα φακέλου εγγραφών (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Στερεοφωνικό"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Μονοφωνικό"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "ΕΓΓΡΑΦΕΣ"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Δεν υπάρχουν ακόμη εγγραφές.\nΠατήστε το κόκκινο κουμπί για να ξεκινήσετε."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "ΕΤΟΙΜΟ"
+
+msgid "● RECORDING"
+msgstr "● ΕΓΓΡΑΦΗ"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ ΣΕ ΠΑΥΣΗ"
+
+msgid "▶ PLAYING"
+msgstr "▶ ΑΝΑΠΑΡΑΓΩΓΗ"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Στερεοφωνικό"
+
+msgid "Mono"
+msgstr "Μονοφωνικό"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Νέα ηχογράφηση στούντιο"
+
+msgid "Ready to Record"
+msgstr "Έτοιμο για εγγραφή"
+
+msgid "Click to Rename"
+msgstr "Κλικ για μετονομασία"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "Delete Recording"
+msgstr "Διαγραφή εγγραφής"
+
+msgid "Confirm Delete"
+msgstr "Επιβεβαίωση διαγραφής"
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Έναρξη εγγραφής (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Διακοπή & αποθήκευση εγγραφής (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Συνέχιση"
+
+msgid "Pause"
+msgstr "Παύση"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Παύση / Συνέχιση σύλληψης (Space)"
+
+msgid "Marker"
+msgstr "Δείκτης"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Τοποθέτηση δείκτη κεφαλαίου (M)"
+
+msgid "−5s"
+msgstr "−5 δ"
+
+msgid "Rewind 5 Seconds"
+msgstr "Επαναφορά 5 δευτερόλεπτα"
+
+msgid "Play"
+msgstr "Αναπαραγωγή"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Αναπαραγωγή / Παύση επιλεγμένης εγγραφής (Space)"
+
+msgid "+5s"
+msgstr "+5 δ"
+
+msgid "Forward 5 Seconds"
+msgstr "Προώθηση 5 δευτερόλεπτα"
+
+msgid "Cycle Playback Speed"
+msgstr "Εναλλαγή ταχύτητας αναπαραγωγής"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Προστέθηκε δείκτης κεφαλαίου στο {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Τοποθετήθηκε δείκτης κεφαλαίου στο {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Η εγγραφή αποθηκεύτηκε στο ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Δεν έχει επιλεγεί εγγραφή για αναπαραγωγή."
+
+msgid "Recording renamed."
+msgstr "Η εγγραφή μετονομάστηκε."
+
+msgid "Invalid name or file already exists."
+msgstr "Μη έγκυρο όνομα ή το αρχείο υπάρχει ήδη."
+
+msgid "Recording deleted."
+msgstr "Η εγγραφή διαγράφηκε."
+
+msgid "Could not delete recording."
+msgstr "Αδυναμία διαγραφής της εγγραφής."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Μικρόφωνο μη διαθέσιμο: {error}"
+
+msgid "PulseAudio error"
+msgstr "Σφάλμα PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "Σταματήστε την εγγραφή πριν από την αναπαραγωγή."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Μη υποστηριζόμενη ή κατεστραμμένη εγγραφή WAV."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Αρχείο"
+
+msgid "Start / Stop _Recording"
+msgstr "Έναρξη / Διακοπή _εγγραφής"
+
+msgid "Open _Recordings Folder"
+msgstr "Άνοιγμα φακέλου _εγγραφών"
+
+msgid "_Quit"
+msgstr "Έ_ξοδος"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "Ή_χος"
+
+msgid "Show _Library Sidebar"
+msgstr "Εμφάνιση πλευρικής στήλης _βιβλιοθήκης"
+
+msgid "Speech _Noise Gate"
+msgstr "Πύλη _θορύβου ομιλίας"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Ποιότητα: 48 kHz Στερεοφωνικό"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Ποιότητα: 44.1 kHz Μονοφωνικό"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Ποιότητα: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Θέμα: Σύστημα"
+
+msgid "Theme: Light"
+msgstr "Θέμα: Ανοιχτό"
+
+msgid "Theme: Dark"
+msgstr "Θέμα: Σκούρο"
+
+msgid "Theme: Live"
+msgstr "Θέμα: Ζωντανό"

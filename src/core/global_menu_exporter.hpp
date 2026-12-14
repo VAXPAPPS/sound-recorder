@@ -5,6 +5,7 @@
 #include <atomic>
 #include <cstdint>
 #include <mutex>
+#include <string>
 #include <thread>
 #include <vector>
 
@@ -35,6 +36,7 @@ struct GlobalMenuState {
     bool noise_gate   = false;
     int  preset_mode  = 0;
     int  theme_mode   = 0;
+    std::string locale_tag;
 
     [[nodiscard]] bool operator==(const GlobalMenuState& o) const noexcept = default;
 };

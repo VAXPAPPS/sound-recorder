@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Bengali Translation (bn_BD)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "সাউন্ড রেকর্ডার"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "রেকর্ডিংয়ের মান পরিবর্তন করুন"
+
+msgid "Gate On"
+msgstr "গেট চালু"
+
+msgid "Gate Off"
+msgstr "গেট বন্ধ"
+
+msgid "Toggle Speech Noise Gate"
+msgstr "স্পিচ নয়েজ গেট টগল করুন"
+
+msgid "Gain {value}"
+msgstr "গেইন {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "রেকর্ডিংস ফোল্ডার খুলুন (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz স্টেরিও"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz মনো"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz হাই-রেজ"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "রেকর্ডিংস"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "এখনো কোনো রেকর্ডিং নেই।\nশুরু করতে লাল বোতামে চাপ দিন।"
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "প্রস্তুত"
+
+msgid "● RECORDING"
+msgstr "● রেকর্ড হচ্ছে"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ বিরতি"
+
+msgid "▶ PLAYING"
+msgstr "▶ চলছে"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "স্টেরিও"
+
+msgid "Mono"
+msgstr "মনো"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "নতুন স্টুডিও রেকর্ডিং"
+
+msgid "Ready to Record"
+msgstr "রেকর্ড করার জন্য প্রস্তুত"
+
+msgid "Click to Rename"
+msgstr "নাম পরিবর্তন করতে ক্লিক করুন"
+
+msgid "Save"
+msgstr "সংরক্ষণ করুন"
+
+msgid "Delete Recording"
+msgstr "রেকর্ডিং মুছুন"
+
+msgid "Confirm Delete"
+msgstr "মোছা নিশ্চিত করুন"
+
+msgid "Cancel"
+msgstr "বাতিল"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "রেকর্ডিং শুরু করুন (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "রেকর্ডিং থামিয়ে সংরক্ষণ করুন (Ctrl+R)"
+
+msgid "Resume"
+msgstr "পুনরায় শুরু"
+
+msgid "Pause"
+msgstr "বিরতি"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "রেকর্ডিং বিরতি / পুনরায় শুরু করুন (Space)"
+
+msgid "Marker"
+msgstr "মার্কার"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "চ্যাপ্টার মার্কার যোগ করুন (M)"
+
+msgid "−5s"
+msgstr "−5s"
+
+msgid "Rewind 5 Seconds"
+msgstr "৫ সেকেন্ড পেছনে যান"
+
+msgid "Play"
+msgstr "চালান"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "নির্বাচিত রেকর্ডিং চালান / বিরতি দিন (Space)"
+
+msgid "+5s"
+msgstr "+5s"
+
+msgid "Forward 5 Seconds"
+msgstr "৫ সেকেন্ড সামনে এগিয়ে যান"
+
+msgid "Cycle Playback Speed"
+msgstr "প্লেব্যাকের গতি পরিবর্তন করুন"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "{time}-এ চ্যাপ্টার মার্কার যোগ করা হয়েছে"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "{time}-এ চ্যাপ্টার মার্কার বসানো হয়েছে"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "রেকর্ডিং ~/Recordings-এ সংরক্ষিত হয়েছে"
+
+msgid "No recording selected to play."
+msgstr "চালানোর জন্য কোনো রেকর্ডিং নির্বাচিত হয়নি।"
+
+msgid "Recording renamed."
+msgstr "রেকর্ডিংয়ের নাম পরিবর্তন করা হয়েছে।"
+
+msgid "Invalid name or file already exists."
+msgstr "অবৈধ নাম অথবা ফাইলটি ইতিমধ্যে বিদ্যমান।"
+
+msgid "Recording deleted."
+msgstr "রেকর্ডিং মুছে ফেলা হয়েছে।"
+
+msgid "Could not delete recording."
+msgstr "রেকর্ডিং মুছে ফেলা যায়নি।"
+
+msgid "Microphone unavailable: {error}"
+msgstr "মাইক্রোফোন উপলব্ধ নয়: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio ত্রুটি"
+
+msgid "Stop recording before playing back."
+msgstr "চালানোর আগে রেকর্ডিং বন্ধ করুন।"
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "অসমর্থিত বা ক্ষতিগ্রস্ত WAV রেকর্ডিং।"
+
+# Global Menu — File
+msgid "_File"
+msgstr "ফাইল"
+
+msgid "Start / Stop _Recording"
+msgstr "রেকর্ডিং শুরু / বন্ধ করুন"
+
+msgid "Open _Recordings Folder"
+msgstr "রেকর্ডিংস ফোল্ডার খুলুন"
+
+msgid "_Quit"
+msgstr "প্রস্থান"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "অডিও"
+
+msgid "Show _Library Sidebar"
+msgstr "লাইব্রেরি সাইডবার দেখান"
+
+msgid "Speech _Noise Gate"
+msgstr "স্পিচ নয়েজ গেট"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "মান: 48 kHz স্টেরিও"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "মান: 44.1 kHz মনো"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "মান: 96 kHz হাই-রেজ"
+
+msgid "Theme: System"
+msgstr "থিম: সিস্টেম"
+
+msgid "Theme: Light"
+msgstr "থিম: হালকা"
+
+msgid "Theme: Dark"
+msgstr "থিম: গাঢ়"
+
+msgid "Theme: Live"
+msgstr "থিম: লাইভ"

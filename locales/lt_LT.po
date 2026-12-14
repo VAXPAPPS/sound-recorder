@@ -1,0 +1,218 @@
+# VAXP Sound Recorder — Lithuanian Translation (lt_LT)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: lt_LT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Garso įrašytuvas"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Perjungti įrašymo kokybę"
+
+msgid "Gate On"
+msgstr "Triukšmo slopinimas įj."
+
+msgid "Gate Off"
+msgstr "Triukšmo slopinimas išj."
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Įjungti / išjungti kalbos triukšmo vartus"
+
+msgid "Gain {value}"
+msgstr "Stiprinimas {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Atverti įrašų aplanką (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "ĮRAŠAI"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Įrašų dar nėra.\nNorėdami pradėti, paspauskite raudoną mygtuką."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "PARUOŠTA"
+
+msgid "● RECORDING"
+msgstr "● ĮRAŠOMA"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ PRISTABDYTA"
+
+msgid "▶ PLAYING"
+msgstr "▶ GROJAMA"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Naujas studijinis įrašas"
+
+msgid "Ready to Record"
+msgstr "Paruošta įrašymui"
+
+msgid "Click to Rename"
+msgstr "Spustelėkite, kad pervadintumėte"
+
+msgid "Save"
+msgstr "Išsaugoti"
+
+msgid "Delete Recording"
+msgstr "Ištrinti įrašą"
+
+msgid "Confirm Delete"
+msgstr "Patvirtinti trynimą"
+
+msgid "Cancel"
+msgstr "Atšaukti"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Pradėti įrašymą (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Sustabdyti ir išsaugoti įrašą (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Tęsti"
+
+msgid "Pause"
+msgstr "Pristabdyti"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Pristabdyti / tęsti įrašymą (Space)"
+
+msgid "Marker"
+msgstr "Žymeklis"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Įterpti skyriaus žymeklį (M)"
+
+msgid "−5s"
+msgstr "−5 s"
+
+msgid "Rewind 5 Seconds"
+msgstr "Atsukti 5 sekundes"
+
+msgid "Play"
+msgstr "Groti"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Groti / pristabdyti pasirinktą įrašą (Space)"
+
+msgid "+5s"
+msgstr "+5 s"
+
+msgid "Forward 5 Seconds"
+msgstr "Prasukti 5 sekundes į priekį"
+
+msgid "Cycle Playback Speed"
+msgstr "Perjungti atkūrimo greitį"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Skyriaus žymeklis pridėtas ties {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Skyriaus žymeklis įterptas ties {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Įrašas išsaugotas aplanke ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Nepasirinktas joks įrašas grojimui."
+
+msgid "Recording renamed."
+msgstr "Įrašas pervadintas."
+
+msgid "Invalid name or file already exists."
+msgstr "Netinkamas pavadinimas arba failas jau egzistuoja."
+
+msgid "Recording deleted."
+msgstr "Įrašas ištrintas."
+
+msgid "Could not delete recording."
+msgstr "Nepavyko ištrinti įrašo."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Mikrofonas nepasiekiamas: {error}"
+
+msgid "PulseAudio error"
+msgstr "PulseAudio klaida"
+
+msgid "Stop recording before playing back."
+msgstr "Sustabdykite įrašymą prieš grodami."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Nepalaikomas arba sugadintas WAV įrašas."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Failas"
+
+msgid "Start / Stop _Recording"
+msgstr "Pradėti / sustabdyti _įrašymą"
+
+msgid "Open _Recordings Folder"
+msgstr "Atverti _įrašų aplanką"
+
+msgid "_Quit"
+msgstr "_Išeiti"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Garsas"
+
+msgid "Show _Library Sidebar"
+msgstr "Rodyti _bibliotekos šoninę juostą"
+
+msgid "Speech _Noise Gate"
+msgstr "Kalbos _triukšmo vartai"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Kokybė: 48 kHz stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Kokybė: 44.1 kHz mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Kokybė: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Tema: Sistemos"
+
+msgid "Theme: Light"
+msgstr "Tema: Šviesi"
+
+msgid "Theme: Dark"
+msgstr "Tema: Tamsi"
+
+msgid "Theme: Live"
+msgstr "Tema: Gyva"
+

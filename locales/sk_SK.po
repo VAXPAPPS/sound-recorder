@@ -1,0 +1,217 @@
+# VAXP Sound Recorder — Slovak Translation (sk_SK)
+msgid ""
+msgstr ""
+"Project-Id-Version: sound-recorder 0.1.0\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+# Application & Window
+msgid "Sound Recorder"
+msgstr "Záznamník zvuku"
+
+# Header Controls & Tooltips
+msgid "Cycle Recording Quality"
+msgstr "Prepnúť kvalitu záznamu"
+
+msgid "Gate On"
+msgstr "Brána zap."
+
+msgid "Gate Off"
+msgstr "Brána vyp."
+
+msgid "Toggle Speech Noise Gate"
+msgstr "Prepnúť šumovú bránu reči"
+
+msgid "Gain {value}"
+msgstr "Zisk {value}"
+
+msgid "Open Recordings Folder (Ctrl+O)"
+msgstr "Otvoriť priečinok nahrávok (Ctrl+O)"
+
+# Quality Presets
+msgid "48 kHz Stereo"
+msgstr "48 kHz Stereo"
+
+msgid "44.1 kHz Mono"
+msgstr "44.1 kHz Mono"
+
+msgid "96 kHz Hi-Res"
+msgstr "96 kHz Hi-Res"
+
+# Sidebar Library
+msgid "RECORDINGS"
+msgstr "NAHRÁVKY"
+
+msgid "No recordings yet.\nPress the red button to start."
+msgstr "Zatiaľ žiadne nahrávky.\nStlačte červené tlačidlo pre spustenie."
+
+# Status Badges & Metadata
+msgid "READY"
+msgstr "PRIPRAVENÉ"
+
+msgid "● RECORDING"
+msgstr "● NAHRÁVANIE"
+
+msgid "❚❚ PAUSED"
+msgstr "❚❚ POZASTAVENÉ"
+
+msgid "▶ PLAYING"
+msgstr "▶ PREHRÁVANIE"
+
+msgid "{rate} kHz • {channels} • {size}"
+msgstr "{rate} kHz • {channels} • {size}"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Mono"
+msgstr "Mono"
+
+# Title, Rename & Delete
+msgid "New Studio Recording"
+msgstr "Nový štúdiový záznam"
+
+msgid "Ready to Record"
+msgstr "Pripravené na záznam"
+
+msgid "Click to Rename"
+msgstr "Kliknite pre premenovanie"
+
+msgid "Save"
+msgstr "Uložiť"
+
+msgid "Delete Recording"
+msgstr "Vymazať nahrávku"
+
+msgid "Confirm Delete"
+msgstr "Potvrdiť vymazanie"
+
+msgid "Cancel"
+msgstr "Zrušiť"
+
+# Transport Controls & Tooltips
+msgid "Start Recording (Ctrl+R)"
+msgstr "Spustiť záznam (Ctrl+R)"
+
+msgid "Stop & Save Recording (Ctrl+R)"
+msgstr "Zastaviť a uložiť záznam (Ctrl+R)"
+
+msgid "Resume"
+msgstr "Pokračovať"
+
+msgid "Pause"
+msgstr "Pozastaviť"
+
+msgid "Pause / Resume Capture (Space)"
+msgstr "Pozastaviť / Pokračovať v zázname (Space)"
+
+msgid "Marker"
+msgstr "Značka"
+
+msgid "Drop Chapter Marker (M)"
+msgstr "Vložiť značku kapitoly (M)"
+
+msgid "−5s"
+msgstr "−5 s"
+
+msgid "Rewind 5 Seconds"
+msgstr "Pretočiť späť o 5 sekúnd"
+
+msgid "Play"
+msgstr "Prehrať"
+
+msgid "Play / Pause Selected Recording (Space)"
+msgstr "Prehrať / Pozastaviť vybranú nahrávku (Space)"
+
+msgid "+5s"
+msgstr "+5 s"
+
+msgid "Forward 5 Seconds"
+msgstr "Pretočiť dopredu o 5 sekúnd"
+
+msgid "Cycle Playback Speed"
+msgstr "Prepnúť rýchlosť prehrávania"
+
+# Toast Notifications & Errors
+msgid "Chapter marker added at {time}"
+msgstr "Značka kapitoly pridaná v {time}"
+
+msgid "Chapter marker dropped at {time}"
+msgstr "Značka kapitoly vložená v {time}"
+
+msgid "Recording saved to ~/Recordings"
+msgstr "Nahrávka uložená do ~/Recordings"
+
+msgid "No recording selected to play."
+msgstr "Nie je vybraná žiadna nahrávka na prehranie."
+
+msgid "Recording renamed."
+msgstr "Nahrávka premenovaná."
+
+msgid "Invalid name or file already exists."
+msgstr "Neplatný názov alebo súbor už existuje."
+
+msgid "Recording deleted."
+msgstr "Nahrávka vymazaná."
+
+msgid "Could not delete recording."
+msgstr "Nepodarilo sa vymazať nahrávku."
+
+msgid "Microphone unavailable: {error}"
+msgstr "Mikrofón nedostupný: {error}"
+
+msgid "PulseAudio error"
+msgstr "Chyba PulseAudio"
+
+msgid "Stop recording before playing back."
+msgstr "Pred prehrávaním zastavte záznam."
+
+msgid "Unsupported or corrupted WAV recording."
+msgstr "Nepodporovaný alebo poškodený záznam WAV."
+
+# Global Menu — File
+msgid "_File"
+msgstr "_Súbor"
+
+msgid "Start / Stop _Recording"
+msgstr "Spustiť / Zastaviť _záznam"
+
+msgid "Open _Recordings Folder"
+msgstr "Otvoriť priečinok _nahrávok"
+
+msgid "_Quit"
+msgstr "_Ukončiť"
+
+# Global Menu — Audio
+msgid "_Audio"
+msgstr "_Zvuk"
+
+msgid "Show _Library Sidebar"
+msgstr "Zobraziť bočný panel _knižnice"
+
+msgid "Speech _Noise Gate"
+msgstr "Šumová _brána reči"
+
+msgid "Quality: 48 kHz Stereo"
+msgstr "Kvalita: 48 kHz Stereo"
+
+msgid "Quality: 44.1 kHz Mono"
+msgstr "Kvalita: 44.1 kHz Mono"
+
+msgid "Quality: 96 kHz Hi-Res"
+msgstr "Kvalita: 96 kHz Hi-Res"
+
+msgid "Theme: System"
+msgstr "Motív: Systémový"
+
+msgid "Theme: Light"
+msgstr "Motív: Svetlý"
+
+msgid "Theme: Dark"
+msgstr "Motív: Tmavý"
+
+msgid "Theme: Live"
+msgstr "Motív: Živý"
